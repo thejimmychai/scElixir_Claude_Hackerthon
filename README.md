@@ -148,3 +148,18 @@ python3 scripts/build_standalone.py
 
 Running actions (the Request-computation button) needs the live server, so offline it is
 disabled with the reason shown.
+
+## `scMagnify × scElixir` Multiome GRN & STAR-Methods Deliverables
+
+- **Formal Scientific Report & Key Resources Table**: [`docs/SCIENTIFIC_REPORT_SCMAGNIFY_SCELIXIR.md`](docs/SCIENTIFIC_REPORT_SCMAGNIFY_SCELIXIR.md)
+- **Organ Migration Workflow**: [`docs/WORKFLOW_MIGRATION_SCMAGNIFY.md`](docs/WORKFLOW_MIGRATION_SCMAGNIFY.md)
+- **Wet-Lab Organoid Candidate Dossier**: [`docs/ACTIONABLE_CANDIDATES_SCMAGNIFY.md`](docs/ACTIONABLE_CANDIDATES_SCMAGNIFY.md) & [`docs/actionable_candidates_scmagnify.csv`](docs/actionable_candidates_scmagnify.csv)
+- **Interactive HTML Story & Slideshow (49 Embedded Primary-Evidence Lightbox Vignettes)**:
+  - [`docs/scelixir_scmagnify_reprogramming_story.html`](docs/scelixir_scmagnify_reprogramming_story.html)
+  - [`docs/scelixir_scmagnify_slideshow.html`](docs/scelixir_scmagnify_slideshow.html)
+  - [`docs/scElixir_scMagnify_Presentation.pptx`](docs/scElixir_scMagnify_Presentation.pptx) & [`docs/scElixir_scMagnify_Presentation.pdf`](docs/scElixir_scMagnify_Presentation.pdf)
+- **Cell Press / BioRender / NIH-BioArt STAR Materials & Methods Plates (Dual `300-DPI .png` + Editable Layered `.svg`)**:
+  - **Plate M1 (12 Multiome Cohorts, Modalities & Cellular Composition)**: [`docs/figures_scmagnify/fig_mm1_multiome_cohorts_and_composition.png`](docs/figures_scmagnify/fig_mm1_multiome_cohorts_and_composition.png) · [`editable .svg`](docs/figures_scmagnify/fig_mm1_multiome_cohorts_and_composition.svg)
+  - **Plate M2 (4-Stage Multiomic Inference & Reversal Pipeline)**: [`docs/figures_scmagnify/fig_mm2_inference_architecture_and_pipeline.png`](docs/figures_scmagnify/fig_mm2_inference_architecture_and_pipeline.png) · [`editable .svg`](docs/figures_scmagnify/fig_mm2_inference_architecture_and_pipeline.svg)
+  - **Plate M3 (10 Referenced Databases & 14-Package Docker Stack)**: [`docs/figures_scmagnify/fig_mm3_reference_databases_and_knowledge_graph.png`](docs/figures_scmagnify/fig_mm3_reference_databases_and_knowledge_graph.png) · [`editable .svg`](docs/figures_scmagnify/fig_mm3_reference_databases_and_knowledge_graph.svg)
+

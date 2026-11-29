@@ -1,0 +1,425 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1150" width="1680" height="1150">
+
+  <defs>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.065"/>
+    </filter>
+    <filter id="softGlow" x="-8%" y="-8%" width="116%" height="116%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#1E293B" flood-opacity="0.09"/>
+    </filter>
+
+    <!-- BioRender / NIH-BioArt Organ & Cell Gradients -->
+    <linearGradient id="hdrNavy" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#1E3A5F"/>
+    </linearGradient>
+    <radialGradient id="lungPink" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFE4E8"/>
+      <stop offset="55%" stop-color="#F6A6B2"/>
+      <stop offset="100%" stop-color="#D96B7C"/>
+    </radialGradient>
+    <linearGradient id="tracheaBlue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="50%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <radialGradient id="tipCellGrad" cx="38%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#E0E7FF"/>
+      <stop offset="60%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#3730A3"/>
+    </radialGradient>
+    <radialGradient id="at2CellGrad" cx="38%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#D1FAE5"/>
+      <stop offset="60%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#065F46"/>
+    </radialGradient>
+    <radialGradient id="at1CellGrad" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#FCE7F3"/>
+      <stop offset="60%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#831843"/>
+    </radialGradient>
+    <radialGradient id="clubCellGrad" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="60%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#92400E"/>
+    </radialGradient>
+    <radialGradient id="gemDropGrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#F0F9FF"/>
+      <stop offset="65%" stop-color="#BAE6FD"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </radialGradient>
+    <radialGradient id="matrigelGrad" cx="50%" cy="65%" r="65%">
+      <stop offset="0%" stop-color="#FDF2F8"/>
+      <stop offset="70%" stop-color="#FBCFE8"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </radialGradient>
+    <linearGradient id="dbTeal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="50%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="dbIndigo" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3730A3"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#312E81"/>
+    </linearGradient>
+    <linearGradient id="dbAmber" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B45309"/>
+      <stop offset="50%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#92400E"/>
+    </linearGradient>
+    <linearGradient id="dbPlum" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#86198F"/>
+      <stop offset="50%" stop-color="#E879F9"/>
+      <stop offset="100%" stop-color="#701A75"/>
+    </linearGradient>
+    <linearGradient id="timelineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3730A3"/>
+      <stop offset="34%" stop-color="#0D9488"/>
+      <stop offset="68%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#9F1239"/>
+    </linearGradient>
+
+    <!-- Crisp Vector Arrowheads -->
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowIndigo" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3730A3"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B45309"/>
+    </marker>
+    <marker id="arrowCrimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#9F1239"/>
+    </marker>
+  </defs>
+  <style>
+    .f-sans { font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif; }
+    .f-mono { font-family: 'DejaVu Sans Mono', Consolas, monospace; }
+  </style>
+
+<rect id="Background" x="0" y="0" width="1680" height="1150" fill="#FFFFFF"/>
+
+  <g id="Header_Banner">
+    <rect x="24" y="18" width="1632" height="68" rx="10" fill="url(#hdrNavy)" filter="url(#cardShadow)"/>
+    <rect x="42" y="33" width="138" height="24" rx="5" fill="#34D399" fill-opacity="0.20" stroke="#34D399" stroke-width="1"/>
+    <text x="111" y="49" text-anchor="middle" class="f-sans" font-size="11.5" font-weight="bold" fill="#6EE7B7" letter-spacing="0.8">STAR METHODS · M2</text>
+    <text x="196" y="47" class="f-sans" font-size="20" font-weight="bold" fill="#FFFFFF">Multiomic Dynamic GRN Inference &amp; Developmental Reversal Architecture (scMagnify × scElixir)</text>
+    <text x="196" y="70" class="f-sans" font-size="12.5" fill="#CBD5E1">Four-Stage Mathematical Pipeline: Scale-Aligned Manifold → Cis-Chromatin Basal Scaffold → Zero-Bias Active-Edge Neural Granger → Pareto Cocktail &amp; Organoid Design</text>
+  </g>
+
+  <!-- STAGE 1: HARMONIZATION & MARKOV FATE ABSORPTION -->
+  <g id="Stage_1_Manifold_and_CellRank">
+    <rect x="24" y="104" width="796" height="462" rx="12" fill="#F8FAFC" stroke="#94A3B8" stroke-width="1.5" filter="url(#cardShadow)"/>
+    <rect x="24" y="104" width="796" height="42" rx="12" fill="#E0F2FE"/>
+    <circle cx="50" cy="125" r="13" fill="#0369A1"/>
+    <text x="50" y="130" text-anchor="middle" class="f-sans" font-size="13.5" font-weight="bold" fill="#FFFFFF">1</text>
+    <text x="72" y="130" class="f-sans" font-size="15.5" font-weight="bold" fill="#0C4A6E">Multi-Cohort Scale Alignment, CSS Manifold &amp; CellRank Absorption</text>
+
+    <!-- Sub-box 1A: Normalization & HGNC Hygiene -->
+    <rect x="44" y="162" width="366" height="178" rx="9" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.2"/>
+    <text x="58" y="184" class="f-sans" font-size="12.5" font-weight="bold" fill="#0369A1">1A. Assay Scale De-Distortion &amp; Gene Canonicalization</text>
+    <g class="f-sans" font-size="11" fill="#334155">
+      <text x="58" y="207">• <tspan font-weight="bold">Fetal scRNA (He / Kim):</tspan> Invert double-log1p → linear CP10k + log1p</text>
+      <text x="58" y="229">• <tspan font-weight="bold">Adult snRNA (HuBMAP):</tspan> Column-wise monotonic quantile alignment</text>
+      <text x="70" y="246" font-size="10.4" fill="#475569">onto LungMAP CP10k reference + 11,486-nucleus snATAC rescue</text>
+      <text x="58" y="268">• <tspan font-weight="bold">HGNC / MGI Merge:</tspan> Sum counts in linear space before log1p</text>
+      <text x="58" y="290">• <tspan font-weight="bold">Ambient Filter:</tspan> Exclude <tspan class="f-mono" font-size="10">RPL*, RPS*, MT-*, HBA/B*, MALAT1</tspan></text>
+      <text x="58" y="312">• <tspan font-weight="bold">Capture-Depth Affinity:</tspan> <tspan class="f-mono" font-size="9.5" fill="#0369A1">E_tilde(g,f) = E(g,f) / mean_g E(g,f)</tspan></text>
+    </g>
+
+    <!-- Sub-box 1B: 6-Method Benchmark & quadbio CSS -->
+    <rect x="430" y="162" width="370" height="178" rx="9" fill="#FFFFFF" stroke="#0284C7" stroke-width="1.2"/>
+    <text x="444" y="184" class="f-sans" font-size="12.5" font-weight="bold" fill="#0369A1">1B. Chronological Manifold Benchmark (6 Methods)</text>
+    <!-- Mini Bar Comparison Graphic -->
+    <g transform="translate(448,200)" class="f-sans" font-size="10.2">
+      <text x="0" y="13" font-weight="bold" fill="#065F46">quadbio CSS (Selected)</text>
+      <rect x="132" y="2" width="112" height="14" rx="3" fill="#10B981"/>
+      <text x="250" y="13" font-weight="bold" fill="#065F46">ρ=0.896 (0.03% leak)</text>
+
+      <text x="0" y="35" fill="#334155">Hybrid CSS + Harmony</text>
+      <rect x="132" y="24" width="102" height="14" rx="3" fill="#38BDF8"/>
+      <text x="240" y="35" fill="#334155">51× safe mixing</text>
+
+      <text x="0" y="57" fill="#334155">Harmony PCA</text>
+      <rect x="132" y="46" width="84" height="14" rx="3" fill="#94A3B8"/>
+      <text x="222" y="57" fill="#475569">ρ=0.642 (score 0.565)</text>
+
+      <text x="0" y="79" font-weight="bold" fill="#991B1B">BBKNN (Rejected)</text>
+      <rect x="132" y="68" width="36" height="14" rx="3" fill="#EF4444"/>
+      <text x="174" y="79" font-weight="bold" fill="#991B1B">40.86% stage leak!</text>
+    </g>
+    <text x="444" y="308" class="f-sans" font-size="10.8" fill="#334155">• <tspan font-weight="bold">Stage-Informed Pseudotime:</tspan> <tspan class="f-mono" font-size="10.0">t = 0.60·DPT + 0.40·rank(Age)</tspan></text>
+    <text x="444" y="327" class="f-sans" font-size="10.8" fill="#334155">• Spline GAM (<tspan class="f-mono" font-size="10.0">test_association</tspan>): <tspan font-weight="bold">FDR &lt; 1e-3, A &gt; 0.25</tspan></text>
+
+    <!-- Sub-box 1C: CellRank Markov Absorption & DAG -->
+    <rect x="44" y="354" width="756" height="194" rx="9" fill="#FFFFFF" stroke="#0369A1" stroke-width="1.3"/>
+    <text x="58" y="376" class="f-sans" font-size="12.5" font-weight="bold" fill="#0C4A6E">1C. Directed Single-Cell Transition Operator &amp; Fundamental-Matrix Fate Absorption (CellRank 2)</text>
+    <!-- Trajectory Bifurcation Vector Graphic -->
+    <g transform="translate(150,462)">
+      <circle cx="-78" cy="0" r="22" fill="url(#tipCellGrad)" stroke="#312E81" stroke-width="1.5"/>
+      <text x="-78" y="4" text-anchor="middle" class="f-sans" font-size="10" font-weight="bold" fill="#FFFFFF">5w Tip</text>
+      <path d="M -54 -6 C -15 -38 15 -48 54 -48" fill="none" stroke="#059669" stroke-width="2.6" marker-end="url(#arrowTeal)"/>
+      <path d="M -54 0 L 54 0" fill="none" stroke="#9F1239" stroke-width="2.6" marker-end="url(#arrowCrimson)"/>
+      <path d="M -54 6 C -15 38 15 48 54 48" fill="none" stroke="#B45309" stroke-width="2.6" marker-end="url(#arrowAmber)"/>
+      <circle cx="80" cy="-48" r="19" fill="url(#at2CellGrad)" stroke="#065F46" stroke-width="1.4"/>
+      <text x="80" y="-44" text-anchor="middle" class="f-sans" font-size="10" font-weight="bold" fill="#064E3B">AT2</text>
+      <circle cx="80" cy="0" r="19" fill="url(#at1CellGrad)" stroke="#831843" stroke-width="1.4"/>
+      <text x="80" y="4" text-anchor="middle" class="f-sans" font-size="10" font-weight="bold" fill="#FFFFFF">AT1</text>
+      <circle cx="80" cy="48" r="22" fill="url(#clubCellGrad)" stroke="#92400E" stroke-width="1.4"/>
+      <text x="80" y="51" text-anchor="middle" class="f-sans" font-size="8.6" font-weight="bold" fill="#78350F">Club/RAS</text>
+    </g>
+    <g class="f-sans" font-size="11.2" fill="#334155">
+      <text x="278" y="404">• <tspan font-weight="bold">Transition Matrix P:</tspan> <tspan class="f-mono" font-size="10.4">PseudotimeKernel(soft)</tspan> (human/mouse) &amp; <tspan class="f-mono" font-size="10.4">VelocityKernel</tspan> (RegVelo)</text>
+      <text x="278" y="428">• <tspan font-weight="bold">Exact Sparse SuperLU Absorption Solve:</tspan></text>
+      <rect x="284" y="438" width="500" height="32" rx="6" fill="#F0F9FF" stroke="#0284C7" stroke-width="1.0"/>
+      <text x="534" y="459" text-anchor="middle" class="f-mono" font-size="10.5" font-weight="bold" fill="#0C4A6E">(I - γ·Q_UU) · X_U = γ·T_US + (1-γ)/3,  γ = 1 - 10⁻⁴  (0 negative probs)</text>
+      <text x="278" y="492">• <tspan font-weight="bold">7 Independent Inference Contexts:</tspan> 4 Chronological Epochs (<tspan class="f-mono" font-size="10.3">T1, T2, T3, T4</tspan> for Q1)</text>
+      <text x="290" y="512">+ 3 Full Developmental Lineages (<tspan class="f-mono" font-size="10.3">Lineage_AT2, Lineage_AT1, Lineage_Club</tspan> for Q2)</text>
+      <text x="278" y="534">• <tspan font-weight="bold">5-Step Diffusion Lag Inputs:</tspan> <tspan class="f-mono" font-size="10.5" fill="#312E81">X_(b,k) = (P^k · X)_b  for lag steps k = 1, 2, 3, 4, 5</tspan></text>
+    </g>
+  </g>
+
+  <!-- Connector Arrow Stage 1 -> Stage 2 -->
+  <line x1="822" y1="335" x2="856" y2="335" stroke="#3730A3" stroke-width="2.6" marker-end="url(#arrowIndigo)"/>
+
+  <!-- STAGE 2: CIS-CHROMATIN BASAL eGRN SCAFFOLD -->
+  <g id="Stage_2_Chromatin_Basal_GRN">
+    <rect x="860" y="104" width="796" height="462" rx="12" fill="#F8FAFC" stroke="#818CF8" stroke-width="1.5" filter="url(#cardShadow)"/>
+    <rect x="860" y="104" width="796" height="42" rx="12" fill="#EEF2FF"/>
+    <circle cx="886" cy="125" r="13" fill="#3730A3"/>
+    <text x="886" y="130" text-anchor="middle" class="f-sans" font-size="13.5" font-weight="bold" fill="#FFFFFF">2</text>
+    <text x="908" y="130" class="f-sans" font-size="15.5" font-weight="bold" fill="#312E81">Cis-Chromatin Enhancer–Promoter Basal eGRN Scaffold (TF → cCRE → Target)</text>
+
+    <!-- BioRender Chromatin Enhancer-Promoter Loop Illustration -->
+    <rect x="880" y="162" width="756" height="196" rx="10" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.2"/>
+    <g id="BioArt_Enhancer_Promoter_Loop" transform="translate(896,174)">
+      <!-- Genomic DNA Line -->
+      <line x1="20" y1="148" x2="418" y2="148" stroke="#334155" stroke-width="3.2"/>
+      <!-- Cis-Correlation Enhancer Loop Arc (routed cleanly above AGGAC motif) -->
+      <path d="M 97 74 C 97 20 325 20 325 136" fill="none" stroke="#E11D48" stroke-width="2.8" stroke-dasharray="6,3"/>
+      <rect x="144" y="24" width="134" height="24" rx="12" fill="#FFF1F2" stroke="#E11D48" stroke-width="1.1"/>
+      <text x="211" y="40" text-anchor="middle" class="f-sans" font-size="10.5" font-weight="bold" fill="#9F1239">±100 kb Cis r &gt; 0.10–0.22</text>
+
+      <!-- Distal Enhancer (cCRE) + Bound Pioneer TF + Nucleosomes -->
+      <rect x="58" y="138" width="78" height="20" rx="5" fill="#FDE68A" stroke="#D97706" stroke-width="1.4"/>
+      <text x="97" y="152" text-anchor="middle" class="f-sans" font-size="10" font-weight="bold" fill="#92400E">cCRE Peak</text>
+      <!-- Pioneer TF Protein + Crisp Motif Above -->
+      <ellipse cx="97" cy="116" rx="34" ry="17" fill="#10B981" stroke="#065F46" stroke-width="1.5"/>
+      <text x="97" y="120" text-anchor="middle" class="f-sans" font-size="10.5" font-weight="bold" fill="#FFFFFF">DBD TF</text>
+      <text x="72" y="92" class="f-mono" font-size="13" font-weight="bold" fill="#16A34A">A</text>
+      <text x="84" y="90" class="f-mono" font-size="15.5" font-weight="bold" fill="#D97706">G</text>
+      <text x="97" y="90" class="f-mono" font-size="15.5" font-weight="bold" fill="#D97706">G</text>
+      <text x="110" y="92" class="f-mono" font-size="13.5" font-weight="bold" fill="#16A34A">A</text>
+      <text x="121" y="93" class="f-mono" font-size="12" font-weight="bold" fill="#2563EB">C</text>
+
+      <!-- Promoter & TSS Arrow -->
+      <rect x="292" y="138" width="66" height="20" rx="5" fill="#DBEAFE" stroke="#2563EB" stroke-width="1.4"/>
+      <text x="325" y="152" text-anchor="middle" class="f-sans" font-size="10" font-weight="bold" fill="#1E40AF">Target TSS</text>
+      <path d="M 328 138 L 328 114 L 370 114" fill="none" stroke="#1E40AF" stroke-width="2.2" marker-end="url(#arrowIndigo)"/>
+      <rect x="360" y="137" width="52" height="22" rx="4" fill="#3B82F6"/>
+      <text x="386" y="152" text-anchor="middle" class="f-sans" font-size="10" font-weight="bold" fill="#FFFFFF">Exon 1</text>
+
+      <!-- Right Side Quantitative Funnel inside Chromatin Box -->
+      <g class="f-sans" font-size="10.6" fill="#334155">
+        <text x="436" y="26" font-weight="bold" font-size="12" fill="#312E81">Empirical Chromatin Filtering Funnel:</text>
+        <text x="436" y="50">1. <tspan font-weight="bold">427,057</tspan> human scTHS-ATAC peaks (<tspan font-weight="bold">163,878</tspan> mouse)</text>
+        <text x="436" y="74">2. <tspan font-weight="bold">4,804</tspan> cis Peak–Gene links (±100 kb of GENCODE TSS)</text>
+        <text x="436" y="98">3. <tspan font-weight="bold">HOCOMOCO v11/v13 + CIS-BP</tspan> PWM scan:</text>
+        <text x="450" y="117" font-weight="bold" fill="#3730A3">→ 17,951 TF → cCRE → Target cis-triples</text>
+        <text x="436" y="140">4. Binary Basal Mask <tspan class="f-mono" font-size="10.2">M_chrom ∈ {0,1}^(P×G)</tspan>:</text>
+        <text x="450" y="159" fill="#065F46" font-weight="bold">• 8,270 Pure-ATAC edges (non-circularity ablation)</text>
+        <text x="450" y="176" fill="#312E81" font-weight="bold">• 9,498 Hybrid edges (+ fetal He2022 eGRN prior)</text>
+      </g>
+    </g>
+
+    <!-- Sub-boxes 2B & 2C: Lambert DBD Filter + Context-Active Gating -->
+    <rect x="880" y="372" width="368" height="176" rx="9" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.2"/>
+    <text x="894" y="394" class="f-sans" font-size="12.3" font-weight="bold" fill="#312E81">2B. Lambert 2018 DBD TF Gate &amp; Artifact Purge</text>
+    <g class="f-sans" font-size="10.9" fill="#334155">
+      <text x="894" y="418">• Restricts candidate regulators to <tspan font-weight="bold">1,639 verified</tspan></text>
+      <text x="906" y="435">human sequence-specific DNA-binding TFs</text>
+      <text x="894" y="457">• Explicitly tags 4 lung co-regulators:</text>
+      <text x="906" y="474" class="f-mono" font-size="10.2" fill="#3730A3">HOPX, YAP1, WWTR1, ID2</text>
+      <text x="894" y="497" fill="#991B1B">• Purges static SCENIC+ pseudo-regulators:</text>
+      <text x="906" y="515" font-weight="bold" fill="#991B1B">WT1 (889-tg mesothelial), TOB2, ZNF813, SFTPC</text>
+      <text x="894" y="535">• Flags 29 dissociation IEG bursts (<tspan font-style="italic">FOS/JUN/EGR1</tspan>)</text>
+    </g>
+
+    <rect x="1264" y="372" width="372" height="176" rx="9" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.2"/>
+    <text x="1278" y="394" class="f-sans" font-size="12.3" font-weight="bold" fill="#312E81">2C. Per-Epoch / Lineage Context-Active Gating</text>
+    <g class="f-sans" font-size="10.9" fill="#334155">
+      <text x="1278" y="418">• Within each epoch (<tspan class="f-mono" font-size="10">T1..T4</tspan>) or lineage (<tspan class="f-mono" font-size="10">AT2/1/Club</tspan>),</text>
+      <text x="1290" y="436">basal edge <tspan class="f-mono" font-size="10">(p, g)</tspan> is active iff both TF &amp; Target satisfy:</text>
+      <rect x="1290" y="446" width="326" height="28" rx="5" fill="#EEF2FF" stroke="#6366F1" stroke-width="0.9"/>
+      <text x="1453" y="464" text-anchor="middle" class="f-mono" font-size="10.8" font-weight="bold" fill="#312E81">detection_rate ≥ 3.0%   AND   std(log1p) ≥ 0.02</text>
+      <text x="1278" y="494">• Paired with <tspan font-weight="bold" fill="#065F46">Zero-Bias Final Linear Init</tspan> (<tspan class="f-mono" font-size="10">b_out = 0</tspan>),</text>
+      <text x="1290" y="512">eliminating +0.1 phantom edges &amp; silencing fetal TFs</text>
+      <text x="1290" y="530">(<tspan font-style="italic" font-weight="bold">SOX9, HMGA2, MYCN, SOX2</tspan> → <tspan font-weight="bold" fill="#991B1B">0 targets in Adult T4</tspan>)</text>
+    </g>
+  </g>
+
+  <!-- Clean Orthogonal Flow Connector Stage 2 -> Stage 3 -->
+  <path d="M 1258 564 L 1258 584 L 422 584 L 422 602" fill="none" stroke="#0F766E" stroke-width="2.6" marker-end="url(#arrowTeal)"/>
+
+
+
+  <!-- STAGE 3: STABILIZED ACTIVE-EDGE scMagnify (MSNGC + REGFACTOR + RTF) -->
+  <g id="Stage_3_scMagnify_Core_Engine">
+    <rect x="24" y="604" width="844" height="524" rx="12" fill="#F4F8F6" stroke="#6EE7B7" stroke-width="1.5" filter="url(#cardShadow)"/>
+    <rect x="24" y="604" width="844" height="42" rx="12" fill="#D1FAE5"/>
+    <circle cx="50" cy="625" r="13" fill="#065F46"/>
+    <text x="50" y="630" text-anchor="middle" class="f-sans" font-size="13.5" font-weight="bold" fill="#FFFFFF">3</text>
+    <text x="72" y="630" class="f-sans" font-size="15.5" font-weight="bold" fill="#064E3B">Stabilized Active-Edge Multi-Scale Neural Granger Engine (scMagnify v0.1.1-scelixir-repro)</text>
+
+    <!-- 3A: Active-Edge MSNGC Neural Diagram + Equations -->
+    <rect x="44" y="660" width="804" height="218" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="1.3"/>
+    <text x="60" y="683" class="f-sans" font-size="12.4" font-weight="bold" fill="#065F46">3A. Sparse Active-Edge Self-Explaining Neural Granger (MSNGC.forward_active · 45.8× CPU Speedup · Exact atol = 1e-6)</text>
+
+    <!-- Neural Lag MLP Schematic -->
+    <g id="BioArt_MSNGC_Network" transform="translate(62,700)">
+      <!-- 5 Lag Input Stack -->
+      <rect x="0" y="4" width="86" height="22" rx="4" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.1"/>
+      <text x="43" y="19" text-anchor="middle" class="f-mono" font-size="9.8" font-weight="bold" fill="#312E81">Lag k=1: P¹X</text>
+      <rect x="0" y="30" width="86" height="22" rx="4" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.1"/>
+      <text x="43" y="45" text-anchor="middle" class="f-mono" font-size="9.8" font-weight="bold" fill="#312E81">Lag k=2: P²X</text>
+      <rect x="0" y="56" width="86" height="22" rx="4" fill="#E0F2FE" stroke="#0284C7" stroke-width="1.1"/>
+      <text x="43" y="71" text-anchor="middle" class="f-mono" font-size="9.8" font-weight="bold" fill="#0369A1">Lag k=3: P³X</text>
+      <rect x="0" y="82" width="86" height="22" rx="4" fill="#ECFDF5" stroke="#059669" stroke-width="1.1"/>
+      <text x="43" y="97" text-anchor="middle" class="f-mono" font-size="9.8" font-weight="bold" fill="#065F46">Lag k=4: P⁴X</text>
+      <rect x="0" y="108" width="86" height="22" rx="4" fill="#ECFDF5" stroke="#059669" stroke-width="1.1"/>
+      <text x="43" y="123" text-anchor="middle" class="f-mono" font-size="9.8" font-weight="bold" fill="#065F46">Lag k=5: P⁵X</text>
+
+      <!-- MLP Hidden=50 + Zero-Bias Active Edges E = ||M||_0 -->
+      <line x1="88" y1="67" x2="118" y2="67" stroke="#059669" stroke-width="1.8" marker-end="url(#arrowTeal)"/>
+      <rect x="122" y="16" width="128" height="104" rx="8" fill="#F0FDF4" stroke="#059669" stroke-width="1.4"/>
+      <text x="186" y="38" text-anchor="middle" class="f-sans" font-size="10.5" font-weight="bold" fill="#064E3B">Lag MLPs f_k(x)</text>
+      <text x="186" y="56" text-anchor="middle" class="f-mono" font-size="9.6" fill="#065F46">hidden = [50] ReLU</text>
+      <text x="186" y="74" text-anchor="middle" class="f-mono" font-size="9.6" font-weight="bold" fill="#991B1B">b_final = 0.0</text>
+      <text x="186" y="92" text-anchor="middle" class="f-mono" font-size="9.6" fill="#312E81">Active E = ||M||₀</text>
+      <text x="186" y="109" text-anchor="middle" class="f-sans" font-size="9.5" fill="#475569">Softmax attn w_k</text>
+
+      <line x1="252" y1="67" x2="280" y2="67" stroke="#059669" stroke-width="1.8" marker-end="url(#arrowTeal)"/>
+
+      <!-- Equations & L1 Lag Box -->
+      <rect x="284" y="2" width="486" height="158" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.1"/>
+      <text x="296" y="24" class="f-mono" font-size="9.9" font-weight="bold" fill="#0F172A">Y_hat(b,g) = Σ_(k=1..5) Σ_(p:(p,g)∈E) [ w_k · f_k(x_(b,k))_e ] · x_(b,k,p)</text>
+      <text x="296" y="48" class="f-mono" font-size="10.0" fill="#334155">L_total = MSE(Y, Y_hat) + λ·[(1-α)||β̃||₂ + α||β̃||₁] + γ·||Δ_t β̃||₂²</text>
+      <text x="296" y="69" class="f-sans" font-size="10.4" fill="#475569">Optimal params: <tspan class="f-mono" font-size="9.8">K=5, lr=1e-3, batch=32, iter=120, λ=3.0, α=0.5, γ=0.02, CV&lt;0.20</tspan></text>
+      <line x1="296" y1="79" x2="758" y2="79" stroke="#E2E8F0" stroke-width="1"/>
+      <text x="296" y="99" class="f-sans" font-size="10.6" font-weight="bold" fill="#065F46">• L1-Normalized Effective Lag τ ∈ [1, 5]:  τ_e = Σ_(k=1..5) k · |β̃_k,e| / Σ_j |β̃_j,e|</text>
+      <text x="308" y="118" class="f-sans" font-size="10.4" fill="#334155">Separates <tspan font-weight="bold" fill="#B45309">Long-Lag Pioneers (τ ≥ 2.65: SOX9, HMGA2, ETV5, FOXA2)</tspan> vs <tspan font-weight="bold" fill="#3730A3">Effectors (τ &lt; 2.65)</tspan></text>
+      <text x="296" y="139" class="f-sans" font-size="10.6" font-weight="bold" fill="#312E81">• Signed Peak-Lag Weight → decoupler MLM Activity (rescues snRNA nuclear dropout)</text>
+    </g>
+
+    <!-- 3B: Isometric 3D Tucker Tensor Decomposition & 3C: Plasma-Membrane RTF Signaling -->
+    <rect x="44" y="892" width="394" height="220" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.2"/>
+    <text x="58" y="914" class="f-sans" font-size="12.2" font-weight="bold" fill="#115E59">3B. Rank-5 Tucker Tensor Decomposition (RegDecomp)</text>
+    <!-- Isometric 3D Tensor Cube Graphic -->
+    <g id="BioArt_Tucker_3D_Cube" transform="translate(106,1008)">
+      <polygon points="-38,-22 8,-44 48,-22 2,0" fill="#99F6E4" stroke="#0F766E" stroke-width="1.3"/>
+      <polygon points="-38,-22 2,0 2,52 -38,30" fill="#2DD4BF" stroke="#0F766E" stroke-width="1.3"/>
+      <polygon points="2,0 48,-22 48,30 2,52" fill="#0D9488" stroke="#0F766E" stroke-width="1.3"/>
+      <text x="5" y="-20" text-anchor="middle" class="f-sans" font-size="9.5" font-weight="bold" fill="#064E3B">TF (P)</text>
+      <text x="-20" y="20" text-anchor="middle" class="f-sans" font-size="9.5" font-weight="bold" fill="#064E3B">Lag (K)</text>
+      <text x="26" y="20" text-anchor="middle" class="f-sans" font-size="9.5" font-weight="bold" fill="#FFFFFF">TG (G)</text>
+      <text x="5" y="72" text-anchor="middle" class="f-mono" font-size="9.5" font-weight="bold" fill="#115E59">𝒯 ∈ ℝ^(5×P×G)</text>
+    </g>
+    <g class="f-sans" font-size="10.8" fill="#334155">
+      <text x="174" y="942">• Factorizes 3-way tensor into <tspan font-weight="bold">R = [5, 5, 5]</tspan></text>
+      <text x="184" y="960"><tspan class="f-mono" font-size="10">RegFactors (RF1..RF5)</tspan> via TensorLy HOOI</text>
+      <text x="174" y="984">• Isolates <tspan font-weight="bold">E2F1/FOXM1</tspan> cell-cycle &amp; <tspan font-weight="bold">IEG</tspan> stress</text>
+      <text x="184" y="1002">factors from developmental fate modules</text>
+      <text x="174" y="1026">• Annotated via <tspan font-weight="bold">FuncEnrich (MSigDB GOBP)</tspan></text>
+      <text x="174" y="1050">• Rendered via <tspan class="f-mono" font-size="10">circosplot, GRNVisualizer</tspan></text>
+      <text x="184" y="1068">(3-ring) &amp; <tspan class="f-mono" font-size="10">GenomeViewer</tspan> (hg38 tracks)</text>
+    </g>
+
+    <rect x="454" y="892" width="394" height="220" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="1.2"/>
+    <text x="468" y="914" class="f-sans" font-size="12.2" font-weight="bold" fill="#92400E">3C. Surface Niche → Receptor → TF (Module 500)</text>
+    <!-- Plasma Membrane Receptor Icon -->
+    <g id="BioArt_Membrane_Receptor" transform="translate(504,1002)">
+      <line x1="-34" y1="-12" x2="34" y2="-12" stroke="#F59E0B" stroke-width="3"/>
+      <line x1="-34" y1="-4" x2="34" y2="-4" stroke="#F59E0B" stroke-width="3"/>
+      <rect x="-8" y="-32" width="16" height="44" rx="6" fill="#0284C7" stroke="#0C4A6E" stroke-width="1.3"/>
+      <circle cx="0" cy="-40" r="6" fill="#EF4444"/>
+      <path d="M 0 14 L 0 34" fill="none" stroke="#B45309" stroke-width="2" marker-end="url(#arrowAmber)"/>
+      <rect x="-22" y="38" width="44" height="18" rx="4" fill="#FEF3C7" stroke="#B45309" stroke-width="1.1"/>
+      <text x="0" y="51" text-anchor="middle" class="f-sans" font-size="9.2" font-weight="bold" fill="#92400E">TF MLM</text>
+    </g>
+    <g class="f-sans" font-size="10.8" fill="#334155">
+      <text x="556" y="942">• Upstream <tspan font-weight="bold">UniProt GO:0005886</tspan> plasma-membrane</text>
+      <text x="566" y="960">gate (excludes intracellular nuclear receptors)</text>
+      <text x="556" y="984">• <tspan class="f-mono" font-size="10">infer_signal_pairs</tspan> (2,000 permutations):</text>
+      <text x="566" y="1002" font-weight="bold" fill="#92400E">761 / 1,490 significant pairs (BH q &lt; 0.05)</text>
+      <text x="556" y="1026">• <tspan font-weight="bold" fill="#065F46">Tip Niche:</tspan> <tspan font-style="italic">FGF10→FGFR2→ETV5/FOXP2</tspan></text>
+      <text x="556" y="1050">• <tspan font-weight="bold" fill="#991B1B">Adult Lock:</tspan> <tspan font-style="italic">MIF/SPP1→CD74/CD44→CEBPD</tspan></text>
+      <text x="566" y="1068">(cov = 0.513, q = 0.0017; + <tspan font-style="italic">NR3C1</tspan> steroid lock)</text>
+    </g>
+  </g>
+
+  <!-- Connector Arrow Stage 3 -> Stage 4 -->
+  <line x1="870" y1="866" x2="904" y2="866" stroke="#9F1239" stroke-width="2.6" marker-end="url(#arrowCrimson)"/>
+
+  <!-- STAGE 4: INTERDISCIPLINARY REPROGRAMMING SYNTHESIS & ORGANOID DESIGN -->
+  <g id="Stage_4_scElixir_Reprogramming_Synthesis">
+    <rect x="908" y="604" width="748" height="524" rx="12" fill="#FDF7F4" stroke="#F5B7B1" stroke-width="1.5" filter="url(#cardShadow)"/>
+    <rect x="908" y="604" width="748" height="42" rx="12" fill="#FFE4E6"/>
+    <circle cx="934" cy="625" r="13" fill="#9F1239"/>
+    <text x="934" y="630" text-anchor="middle" class="f-sans" font-size="13.5" font-weight="bold" fill="#FFFFFF">4</text>
+    <text x="956" y="630" class="f-sans" font-size="15.2" font-weight="bold" fill="#881337">Interdisciplinary Reprogramming Synthesis &amp; Human Organoid Protocol</text>
+
+    <!-- 4A: Orthogonal Computational Engines -->
+    <rect x="928" y="660" width="708" height="218" rx="10" fill="#FFFFFF" stroke="#E11D48" stroke-width="1.2"/>
+    <text x="944" y="683" class="f-sans" font-size="12.4" font-weight="bold" fill="#881337">4A. Five Orthogonal In-Silico Perturbation &amp; Chemical Validation Engines (14-Package Stack)</text>
+    <g class="f-sans" font-size="10.9" fill="#334155">
+      <text x="944" y="708">1. <tspan font-weight="bold" fill="#0F172A">Sherman-Morrison Leave-Self-Out Ridge (LSO-Ridge):</tspan> Combinatorial 1–4 TF Pareto frontier;</text>
+      <text x="960" y="726"><tspan class="f-mono" font-size="10.0" fill="#9F1239">k* = 4 elbow (REI = 0.4289, Δcos = +0.4646, z = 9.95, p = 0.002 vs 500 random-TF &amp; shuffled nulls)</tspan></text>
+      <text x="944" y="749">2. <tspan font-weight="bold" fill="#0F172A">CellOracle &amp; Dynamo Vector Fields:</tspan> Quiver reversal flow + Least-Action Path saddle flattening</text>
+      <text x="944" y="772">3. <tspan font-weight="bold" fill="#0F172A">Layer-1/2 Yamanaka OSKM Audit (ENCODE OCT4 ChIP):</tspan> <tspan class="f-mono" font-size="10.1" fill="#065F46">LungTF 93.0% focal / 21.4% global</tspan></text>
+      <text x="960" y="790">vs <tspan class="f-mono" font-size="10.1" fill="#991B1B">OSKM 9.3% / 0.75%</tspan> at <tspan font-weight="bold" fill="#065F46">628× lower off-target burden</tspan> (0.0020 vs 1.2560 squamous/teratoma)</text>
+      <text x="944" y="813">4. <tspan font-weight="bold" fill="#0F172A">Zero-Shot PertFormer 3B Transformer:</tspan> Human <tspan class="f-mono" font-size="10.1">AT2→Tip cos 0.6564 → 0.7631 (1.93× &gt; OSKM)</tspan>; mouse flat</text>
+      <text x="944" y="836">5. <tspan font-weight="bold" fill="#0F172A">LINCS / Tahoe / SiPer Screen:</tspan> Resolves <tspan font-weight="bold" fill="#991B1B">Steroid Paradox</tspan> (#5 budesonide → withdraw Dex!);</text>
+      <text x="960" y="854">retains replication-coupled <tspan font-weight="bold">Decitabine (109.8) / GSK3484862 + CHIR99021 + RepSox</tspan></text>
+    </g>
+
+    <!-- 4B: BioRender Primary Human HTII-280+ AT2 Organoid Reversal Protocol -->
+    <rect x="928" y="892" width="708" height="220" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="1.3"/>
+    <text x="944" y="914" class="f-sans" font-size="12.4" font-weight="bold" fill="#065F46">4B. Streamlined 3-Phase Adult Human HTII-280+ AT2 Organoid Validation Blueprint (16 Candidates)</text>
+
+    <!-- BioArt Organoid Dome + Vectors -->
+    <g id="BioArt_Organoid_Matrigel_Dome" transform="translate(1002,1018)">
+      <path d="M -56 38 A 56 52 0 0 1 56 38 Z" fill="url(#matrigelGrad)" stroke="#DB2777" stroke-width="1.4"/>
+      <!-- Budding Reverted Tip Organoid inside Dome -->
+      <circle cx="0" cy="10" r="16" fill="#818CF8" fill-opacity="0.7" stroke="#312E81" stroke-width="1.4"/>
+      <circle cx="-15" cy="2" r="10" fill="#A5B4FC" stroke="#312E81" stroke-width="1.2"/>
+      <circle cx="15" cy="0" r="10.5" fill="#A5B4FC" stroke="#312E81" stroke-width="1.2"/>
+      <circle cx="0" cy="-8" r="9.5" fill="#C7D2FE" stroke="#312E81" stroke-width="1.2"/>
+      <!-- LNP & Lentivirus Icons above Dome -->
+      <polygon points="-38,-38 -28,-44 -18,-38 -18,-26 -28,-20 -38,-26" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.3"/>
+      <text x="-28" y="-29" text-anchor="middle" class="f-sans" font-size="7.5" font-weight="bold" fill="#312E81">LV</text>
+      <circle cx="28" cy="-32" r="10" fill="#FEF3C7" stroke="#D97706" stroke-width="1.3" stroke-dasharray="2,1.5"/>
+      <text x="28" y="-29" text-anchor="middle" class="f-sans" font-size="7.5" font-weight="bold" fill="#92400E">LNP</text>
+      <text x="0" y="56" text-anchor="middle" class="f-sans" font-size="9.6" font-weight="bold" fill="#831843">3D Matrigel Dome</text>
+    </g>
+
+    <g class="f-sans" font-size="10.6" fill="#334155">
+      <rect x="1078" y="928" width="542" height="50" rx="6" fill="#EEF2FF" stroke="#6366F1" stroke-width="1.0"/>
+      <text x="1090" y="947"><tspan font-weight="bold" fill="#312E81">Phase I (Days 0–2 · Brake Release):</tspan> Single LV <tspan class="f-mono" font-size="9.8">Tet-On SOX9-P2A-HMGA2</tspan> (MOI≤2, Dox-On)</text>
+      <text x="1090" y="966">+ <tspan class="f-mono" font-size="9.8">LNP-siRNA CEBPA+CEBPD (25 nM)</tspan> + <tspan font-weight="bold" fill="#991B1B">0 nM Dex</tspan> + FGF10 / CHIR / RepSox</text>
+
+      <rect x="1078" y="986" width="542" height="48" rx="6" fill="#ECFDF5" stroke="#10B981" stroke-width="1.0"/>
+      <text x="1090" y="1005"><tspan font-weight="bold" fill="#065F46">Phase II (Days 2–5 · S-Phase Epigenetic Unlock):</tspan> Endogenous <tspan font-style="italic">FGF10→FGFR2→ETV5</tspan></text>
+      <text x="1090" y="1023">+ Post-Ki67 <tspan class="f-mono" font-size="9.8">Days 1–3 50 nM Decitabine</tspan> (or catalytic <tspan class="f-mono" font-size="9.8">GSK3484862 500 nM</tspan>)</text>
+
+      <rect x="1078" y="1042" width="542" height="56" rx="6" fill="#FFFBEB" stroke="#F59E0B" stroke-width="1.0"/>
+      <text x="1090" y="1061"><tspan font-weight="bold" fill="#92400E">Phase III (Days 5–17 · Dox-Off &amp; 3 Mandatory Controls):</tspan> Washout Dox at Day 5;</text>
+      <text x="1090" y="1079">(1) Niche+Empty-LV, (2) +DCI ≥60% SFTPC+ rescue, (3) <tspan font-weight="bold">Single-Cell Clonal AT2+AT1 Split</tspan></text>
+    </g>
+  </g>
+</svg>

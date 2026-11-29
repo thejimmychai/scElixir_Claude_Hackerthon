@@ -1,0 +1,571 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1150" width="1680" height="1150">
+
+  <defs>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.065"/>
+    </filter>
+    <filter id="softGlow" x="-8%" y="-8%" width="116%" height="116%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#1E293B" flood-opacity="0.09"/>
+    </filter>
+
+    <!-- BioRender / NIH-BioArt Organ & Cell Gradients -->
+    <linearGradient id="hdrNavy" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#1E3A5F"/>
+    </linearGradient>
+    <radialGradient id="lungPink" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFE4E8"/>
+      <stop offset="55%" stop-color="#F6A6B2"/>
+      <stop offset="100%" stop-color="#D96B7C"/>
+    </radialGradient>
+    <linearGradient id="tracheaBlue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="50%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <radialGradient id="tipCellGrad" cx="38%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#E0E7FF"/>
+      <stop offset="60%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#3730A3"/>
+    </radialGradient>
+    <radialGradient id="at2CellGrad" cx="38%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#D1FAE5"/>
+      <stop offset="60%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#065F46"/>
+    </radialGradient>
+    <radialGradient id="at1CellGrad" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#FCE7F3"/>
+      <stop offset="60%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#831843"/>
+    </radialGradient>
+    <radialGradient id="clubCellGrad" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="60%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#92400E"/>
+    </radialGradient>
+    <radialGradient id="gemDropGrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#F0F9FF"/>
+      <stop offset="65%" stop-color="#BAE6FD"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </radialGradient>
+    <radialGradient id="matrigelGrad" cx="50%" cy="65%" r="65%">
+      <stop offset="0%" stop-color="#FDF2F8"/>
+      <stop offset="70%" stop-color="#FBCFE8"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </radialGradient>
+    <linearGradient id="dbTeal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="50%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="dbIndigo" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3730A3"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#312E81"/>
+    </linearGradient>
+    <linearGradient id="dbAmber" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B45309"/>
+      <stop offset="50%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#92400E"/>
+    </linearGradient>
+    <linearGradient id="dbPlum" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#86198F"/>
+      <stop offset="50%" stop-color="#E879F9"/>
+      <stop offset="100%" stop-color="#701A75"/>
+    </linearGradient>
+    <linearGradient id="timelineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3730A3"/>
+      <stop offset="34%" stop-color="#0D9488"/>
+      <stop offset="68%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#9F1239"/>
+    </linearGradient>
+
+    <!-- Crisp Vector Arrowheads -->
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowIndigo" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3730A3"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B45309"/>
+    </marker>
+    <marker id="arrowCrimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#9F1239"/>
+    </marker>
+  </defs>
+  <style>
+    .f-sans { font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif; }
+    .f-mono { font-family: 'DejaVu Sans Mono', Consolas, monospace; }
+  </style>
+
+<rect id="Background" x="0" y="0" width="1680" height="1150" fill="#FFFFFF"/>
+
+  <g id="Header_Banner">
+    <rect x="24" y="18" width="1632" height="68" rx="10" fill="url(#hdrNavy)" filter="url(#cardShadow)"/>
+    <rect x="42" y="33" width="138" height="24" rx="5" fill="#38BDF8" fill-opacity="0.20" stroke="#38BDF8" stroke-width="1"/>
+    <text x="111" y="49" text-anchor="middle" class="f-sans" font-size="11.5" font-weight="bold" fill="#7DD3FC" letter-spacing="0.8">STAR METHODS · M1</text>
+    <text x="196" y="47" class="f-sans" font-size="20" font-weight="bold" fill="#FFFFFF">Multi-Species Developmental Multiome Provenance, Assay Modalities &amp; Epithelial Cell Composition</text>
+    <text x="196" y="70" class="f-sans" font-size="12.5" fill="#CBD5E1">12 Primary Single-Cell &amp; Single-Nucleus Multiome Datasets Across Human Lung Lifespan (5 PCW → 56.8 yr), Mouse Lung (E12.5 → 7 wk) &amp; Preprint Benchmarks</text>
+  </g>
+
+  <g id="Panel_A_Human_Lung_Cohorts">
+    <rect x="24" y="102" width="1632" height="418" rx="12" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.4" filter="url(#cardShadow)"/>
+    <circle cx="50" cy="126" r="13" fill="#1E293B"/>
+    <text x="50" y="131" text-anchor="middle" class="f-sans" font-size="13.5" font-weight="bold" fill="#FFFFFF">A</text>
+    <text x="72" y="131" class="f-sans" font-size="16" font-weight="bold" fill="#0F172A">Human Developmental &amp; Lifespan Lung Multiome Continuum (5 Primary Cohorts · hg38 / GRCh38 · 5 PCW → 56.8 yr)</text>
+
+    <!-- Chronological Developmental Timeline Bar -->
+    <rect x="56" y="152" width="1568" height="10" rx="5" fill="url(#timelineGrad)"/>
+    <g id="Epoch_Badges" class="f-sans" font-size="10.8" font-weight="bold">
+      <rect x="56" y="168" width="356" height="24" rx="12" fill="#EEF2FF" stroke="#4F46E5" stroke-width="1.2"/>
+      <text x="234" y="184" text-anchor="middle" fill="#312E81">Epoch T1 · Embryonic / Pseudoglandular (5–16 PCW · n = 3,261)</text>
+
+      <rect x="434" y="168" width="368" height="24" rx="12" fill="#CCFBF1" stroke="#0D9488" stroke-width="1.2"/>
+      <text x="618" y="184" text-anchor="middle" fill="#115E59">Epoch T2 · Canalicular / Early Saccular (18–23 PCW · n = 3,958)</text>
+
+      <rect x="824" y="168" width="382" height="24" rx="12" fill="#FEF3C7" stroke="#D97706" stroke-width="1.2"/>
+      <text x="1015" y="184" text-anchor="middle" fill="#92400E">Epoch T3 · Perinatal / Infant Alveologenesis (D0–3 yr · n = 1,574)</text>
+
+      <rect x="1228" y="168" width="402" height="24" rx="12" fill="#FFE4E6" stroke="#BE123C" stroke-width="1.2"/>
+      <text x="1429" y="184" text-anchor="middle" fill="#881337">Epoch T4 · Pediatric &amp; Mature Adult Homeostasis (9–56.8 yr · n = 1,463)</text>
+    </g>
+  </g>
+
+  <g id="Human_Cohort_Card_1" filter="url(#softGlow)">
+    <rect x="44" y="206" width="304" height="296" rx="10" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.5"/>
+    <rect x="44" y="206" width="304" height="54" rx="10" fill="#EEF2FF"/>
+    <line x1="44" y1="260" x2="348" y2="260" stroke="#4F46E5" stroke-width="1.0" stroke-opacity="0.45"/>
+    <text x="58" y="229" class="f-sans" font-size="13.5" font-weight="bold" fill="#0F172A">1. He et al., Cell 2022</text>
+    <text x="58" y="248" class="f-sans" font-size="10.8" font-weight="bold" fill="#4F46E5">E-MTAB-11278 · Human Fetal Lung Atlas</text>
+    
+    <g id="BioArt_Fetal_Lung_Bud" transform="translate(314,234) scale(0.52)">
+      <path d="M -3 -26 L -3 -6 C -3 0 -16 8 -22 18 C -26 24 -20 30 -14 25 C -9 20 -4 11 0 6 C 4 11 9 20 14 25 C 20 30 26 24 22 18 C 16 8 3 0 3 -6 L 3 -26 Z"
+            fill="url(#tipCellGrad)" stroke="#312E81" stroke-width="1.6"/>
+      <circle cx="-18" cy="22" r="6.5" fill="#818CF8" fill-opacity="0.45" stroke="#312E81" stroke-width="1.2"/>
+      <circle cx="18" cy="22" r="6.5" fill="#818CF8" fill-opacity="0.45" stroke="#312E81" stroke-width="1.2"/>
+      <line x1="-3" y1="-20" x2="3" y2="-20" stroke="#E0E7FF" stroke-width="1.5"/>
+      <line x1="-3" y1="-14" x2="3" y2="-14" stroke="#E0E7FF" stroke-width="1.5"/>
+    </g>
+    <g class="f-sans" font-size="11.2" fill="#334155">
+      <text x="58" y="283"><tspan font-weight="bold" fill="#0F172A">Window:</tspan> 5–22 PCW (Embryonic → Canalicular)</text>
+      <text x="58" y="308"><tspan font-weight="bold" fill="#0F172A">Modality:</tspan> 10x scRNA-seq + Matched scATAC eGRN</text>
+      <text x="58" y="333"><tspan font-weight="bold" fill="#0F172A">Cells:</tspan> 5,860 epi (3,667 prior) → Tip, Airway, AT2/1</text>
+      <text x="58" y="358"><tspan font-weight="bold" fill="#0F172A">Features:</tspan> he_egrn_gene_level.tsv · 60 HGNC merges</text>
+    </g>
+    <rect x="56" y="376" width="280" height="32" rx="6" fill="#EEF2FF" stroke="#4F46E5" stroke-width="0.9" stroke-opacity="0.6"/>
+    <text x="64" y="396" class="f-sans" font-size="10.6" font-weight="bold" fill="#1E293B">QC: Scale fix: inverted double-log1p → CP10k</text>
+    
+    <g id="BioArt_Multiome_GEM" transform="translate(82,454) scale(0.82)">
+      <circle cx="0" cy="0" r="24" fill="url(#gemDropGrad)" fill-opacity="0.88" stroke="#0284C7" stroke-width="1.5"/>
+      <!-- Gel Bead -->
+      <circle cx="-9" cy="-6" r="7.5" fill="#6366F1" stroke="#312E81" stroke-width="1.2"/>
+      <line x1="-2" y1="-8" x2="6" y2="-11" stroke="#312E81" stroke-width="1.1"/>
+      <line x1="-2" y1="-4" x2="7" y2="-4" stroke="#0F766E" stroke-width="1.1"/>
+      <!-- Nucleus with Nucleosome + mRNA -->
+      <ellipse cx="7" cy="6" rx="11" ry="9" fill="#FFFBEB" stroke="#B45309" stroke-width="1.1" stroke-dasharray="2.5,1.5"/>
+      <path d="M 1 5 Q 5 1 9 5 T 15 5" fill="none" stroke="#D97706" stroke-width="1.5"/>
+      <circle cx="5" cy="9" r="2.3" fill="#EC4899"/>
+      <circle cx="11" cy="9" r="2.3" fill="#EC4899"/>
+    </g>
+    <text x="116" y="448" class="f-mono" font-size="10.2" font-weight="bold" fill="#4F46E5">HGNC-2025 Canonical</text>
+    <text x="116" y="466" class="f-sans" font-size="10.2" fill="#475569">0 legacy gene aliases</text>
+  </g>
+
+  <g id="Human_Cohort_Card_2" filter="url(#softGlow)">
+    <rect x="362" y="206" width="304" height="296" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.5"/>
+    <rect x="362" y="206" width="304" height="54" rx="10" fill="#F0FDFA"/>
+    <line x1="362" y1="260" x2="666" y2="260" stroke="#0D9488" stroke-width="1.0" stroke-opacity="0.45"/>
+    <text x="376" y="229" class="f-sans" font-size="13.5" font-weight="bold" fill="#0F172A">2. Kim et al., 2022–2023</text>
+    <text x="376" y="248" class="f-sans" font-size="10.8" font-weight="bold" fill="#0D9488">Fetal Distal Lung 10x Multiome</text>
+    
+    <g id="BioArt_Fetal_Lung_Bud" transform="translate(632,234) scale(0.52)">
+      <path d="M -3 -26 L -3 -6 C -3 0 -16 8 -22 18 C -26 24 -20 30 -14 25 C -9 20 -4 11 0 6 C 4 11 9 20 14 25 C 20 30 26 24 22 18 C 16 8 3 0 3 -6 L 3 -26 Z"
+            fill="url(#tipCellGrad)" stroke="#312E81" stroke-width="1.6"/>
+      <circle cx="-18" cy="22" r="6.5" fill="#818CF8" fill-opacity="0.45" stroke="#312E81" stroke-width="1.2"/>
+      <circle cx="18" cy="22" r="6.5" fill="#818CF8" fill-opacity="0.45" stroke="#312E81" stroke-width="1.2"/>
+      <line x1="-3" y1="-20" x2="3" y2="-20" stroke="#E0E7FF" stroke-width="1.5"/>
+      <line x1="-3" y1="-14" x2="3" y2="-14" stroke="#E0E7FF" stroke-width="1.5"/>
+    </g>
+    <g class="f-sans" font-size="11.2" fill="#334155">
+      <text x="376" y="283"><tspan font-weight="bold" fill="#0F172A">Window:</tspan> 12–23 PCW (PCW12/14/15/16 &amp; PCW18–23)</text>
+      <text x="376" y="308"><tspan font-weight="bold" fill="#0F172A">Modality:</tspan> Paired 10x Single-Nucleus RNA + ATAC</text>
+      <text x="376" y="333"><tspan font-weight="bold" fill="#0F172A">Cells:</tspan> 22,758 epi (4,536 prior) → TiP1/2, AT2l, AT1l</text>
+      <text x="376" y="358"><tspan font-weight="bold" fill="#0F172A">Features:</tspan> kim_epithelial + kim_multiome_atac_epi.h5ad</text>
+    </g>
+    <rect x="374" y="376" width="280" height="32" rx="6" fill="#F0FDFA" stroke="#0D9488" stroke-width="0.9" stroke-opacity="0.6"/>
+    <text x="382" y="396" class="f-sans" font-size="10.6" font-weight="bold" fill="#1E293B">QC: 78 HGNC legacy merges · balanced ≤400/bin</text>
+    
+    <g id="BioArt_Multiome_GEM" transform="translate(400,454) scale(0.82)">
+      <circle cx="0" cy="0" r="24" fill="url(#gemDropGrad)" fill-opacity="0.88" stroke="#0284C7" stroke-width="1.5"/>
+      <!-- Gel Bead -->
+      <circle cx="-9" cy="-6" r="7.5" fill="#6366F1" stroke="#312E81" stroke-width="1.2"/>
+      <line x1="-2" y1="-8" x2="6" y2="-11" stroke="#312E81" stroke-width="1.1"/>
+      <line x1="-2" y1="-4" x2="7" y2="-4" stroke="#0F766E" stroke-width="1.1"/>
+      <!-- Nucleus with Nucleosome + mRNA -->
+      <ellipse cx="7" cy="6" rx="11" ry="9" fill="#FFFBEB" stroke="#B45309" stroke-width="1.1" stroke-dasharray="2.5,1.5"/>
+      <path d="M 1 5 Q 5 1 9 5 T 15 5" fill="none" stroke="#D97706" stroke-width="1.5"/>
+      <circle cx="5" cy="9" r="2.3" fill="#EC4899"/>
+      <circle cx="11" cy="9" r="2.3" fill="#EC4899"/>
+    </g>
+    <text x="434" y="448" class="f-mono" font-size="10.2" font-weight="bold" fill="#0D9488">HGNC-2025 Canonical</text>
+    <text x="434" y="466" class="f-sans" font-size="10.2" fill="#475569">0 legacy gene aliases</text>
+  </g>
+
+  <g id="Human_Cohort_Card_3" filter="url(#softGlow)">
+    <rect x="680" y="206" width="312" height="296" rx="10" fill="#FFFFFF" stroke="#D97706" stroke-width="1.5"/>
+    <rect x="680" y="206" width="312" height="54" rx="10" fill="#FFFBEB"/>
+    <line x1="680" y1="260" x2="992" y2="260" stroke="#D97706" stroke-width="1.0" stroke-opacity="0.45"/>
+    <text x="694" y="229" class="f-sans" font-size="13.5" font-weight="bold" fill="#0F172A">3. Duong et al., Dev. Cell 2022</text>
+    <text x="694" y="248" class="f-sans" font-size="10.8" font-weight="bold" fill="#D97706">NHLBI LungMAP Perinatal Chromatin/RNA</text>
+    
+    <g id="BioArt_Adult_Lung" transform="translate(958,234) scale(0.52)">
+      <!-- Left & Right Lung Lobes -->
+      <path d="M -5 -10 C -16 -24 -34 -18 -36 4 C -38 20 -32 30 -18 29 C -8 28 -4 20 -4 8 Z"
+            fill="url(#lungPink)" stroke="#9F1239" stroke-width="1.4"/>
+      <path d="M 5 -10 C 16 -24 34 -18 36 4 C 38 20 32 30 18 29 C 8 28 4 20 4 8 Z"
+            fill="url(#lungPink)" stroke="#9F1239" stroke-width="1.4"/>
+      <!-- Lobar Fissures -->
+      <path d="M -35 6 C -24 8 -14 2 -5 0" fill="none" stroke="#BE123C" stroke-width="0.9" stroke-opacity="0.55"/>
+      <path d="M 35 2 C 24 4 14 0 5 -2" fill="none" stroke="#BE123C" stroke-width="0.9" stroke-opacity="0.55"/>
+      <path d="M 34 15 C 24 16 15 12 5 9" fill="none" stroke="#BE123C" stroke-width="0.9" stroke-opacity="0.55"/>
+      <!-- Trachea & Primary Bronchi -->
+      <path d="M -3 -28 L 3 -28 L 3 -9 L 13 0 L 10 3 L 0 -5 L -10 3 L -13 0 L -3 -9 Z"
+            fill="url(#tracheaBlue)" stroke="#0369A1" stroke-width="1.2"/>
+      <line x1="-2.5" y1="-23" x2="2.5" y2="-23" stroke="#0284C7" stroke-width="1.1"/>
+      <line x1="-2.5" y1="-18" x2="2.5" y2="-18" stroke="#0284C7" stroke-width="1.1"/>
+      <line x1="-2.5" y1="-13" x2="2.5" y2="-13" stroke="#0284C7" stroke-width="1.1"/>
+    </g>
+    <g class="f-sans" font-size="11.2" fill="#334155">
+      <text x="694" y="283"><tspan font-weight="bold" fill="#0F172A">Window:</tspan> Day 1, 14 mo, 3 yr (T3) &amp; 9 yr (T4)</text>
+      <text x="694" y="308"><tspan font-weight="bold" fill="#0F172A">Modality:</tspan> Paired SNARE-seq2 / scTHS-ATAC + snRNA</text>
+      <text x="694" y="333"><tspan font-weight="bold" fill="#0F172A">Cells:</tspan> 9,477 epi (34,227 total) → AT2, AT1 &amp; Club</text>
+      <text x="694" y="358"><tspan font-weight="bold" fill="#0F172A">Features:</tspan> 427,057 hg38 cCRE peaks · 4,804 cis-links</text>
+    </g>
+    <rect x="692" y="376" width="288" height="32" rx="6" fill="#FFFBEB" stroke="#D97706" stroke-width="0.9" stroke-opacity="0.6"/>
+    <text x="700" y="396" class="f-sans" font-size="10.6" font-weight="bold" fill="#1E293B">QC: Primary cis Peak–Gene (±100 kb) scaffold</text>
+    
+    <g id="BioArt_Multiome_GEM" transform="translate(718,454) scale(0.82)">
+      <circle cx="0" cy="0" r="24" fill="url(#gemDropGrad)" fill-opacity="0.88" stroke="#0284C7" stroke-width="1.5"/>
+      <!-- Gel Bead -->
+      <circle cx="-9" cy="-6" r="7.5" fill="#6366F1" stroke="#312E81" stroke-width="1.2"/>
+      <line x1="-2" y1="-8" x2="6" y2="-11" stroke="#312E81" stroke-width="1.1"/>
+      <line x1="-2" y1="-4" x2="7" y2="-4" stroke="#0F766E" stroke-width="1.1"/>
+      <!-- Nucleus with Nucleosome + mRNA -->
+      <ellipse cx="7" cy="6" rx="11" ry="9" fill="#FFFBEB" stroke="#B45309" stroke-width="1.1" stroke-dasharray="2.5,1.5"/>
+      <path d="M 1 5 Q 5 1 9 5 T 15 5" fill="none" stroke="#D97706" stroke-width="1.5"/>
+      <circle cx="5" cy="9" r="2.3" fill="#EC4899"/>
+      <circle cx="11" cy="9" r="2.3" fill="#EC4899"/>
+    </g>
+    <text x="752" y="448" class="f-mono" font-size="10.2" font-weight="bold" fill="#D97706">HGNC-2025 Canonical</text>
+    <text x="752" y="466" class="f-sans" font-size="10.2" fill="#475569">0 legacy gene aliases</text>
+  </g>
+
+  <g id="Human_Cohort_Card_4" filter="url(#softGlow)">
+    <rect x="1006" y="206" width="298" height="296" rx="10" fill="#FFFFFF" stroke="#7C3AED" stroke-width="1.5"/>
+    <rect x="1006" y="206" width="298" height="54" rx="10" fill="#F5F3FF"/>
+    <line x1="1006" y1="260" x2="1304" y2="260" stroke="#7C3AED" stroke-width="1.0" stroke-opacity="0.45"/>
+    <text x="1020" y="229" class="f-sans" font-size="13.5" font-weight="bold" fill="#0F172A">4. LungMAP Pediatric Atlas</text>
+    <text x="1020" y="248" class="f-sans" font-size="10.8" font-weight="bold" fill="#7C3AED">31-Donor Neonatal &amp; Infant Reference</text>
+    
+    <g id="BioArt_Adult_Lung" transform="translate(1270,234) scale(0.52)">
+      <!-- Left & Right Lung Lobes -->
+      <path d="M -5 -10 C -16 -24 -34 -18 -36 4 C -38 20 -32 30 -18 29 C -8 28 -4 20 -4 8 Z"
+            fill="url(#lungPink)" stroke="#9F1239" stroke-width="1.4"/>
+      <path d="M 5 -10 C 16 -24 34 -18 36 4 C 38 20 32 30 18 29 C 8 28 4 20 4 8 Z"
+            fill="url(#lungPink)" stroke="#9F1239" stroke-width="1.4"/>
+      <!-- Lobar Fissures -->
+      <path d="M -35 6 C -24 8 -14 2 -5 0" fill="none" stroke="#BE123C" stroke-width="0.9" stroke-opacity="0.55"/>
+      <path d="M 35 2 C 24 4 14 0 5 -2" fill="none" stroke="#BE123C" stroke-width="0.9" stroke-opacity="0.55"/>
+      <path d="M 34 15 C 24 16 15 12 5 9" fill="none" stroke="#BE123C" stroke-width="0.9" stroke-opacity="0.55"/>
+      <!-- Trachea & Primary Bronchi -->
+      <path d="M -3 -28 L 3 -28 L 3 -9 L 13 0 L 10 3 L 0 -5 L -10 3 L -13 0 L -3 -9 Z"
+            fill="url(#tracheaBlue)" stroke="#0369A1" stroke-width="1.2"/>
+      <line x1="-2.5" y1="-23" x2="2.5" y2="-23" stroke="#0284C7" stroke-width="1.1"/>
+      <line x1="-2.5" y1="-18" x2="2.5" y2="-18" stroke="#0284C7" stroke-width="1.1"/>
+      <line x1="-2.5" y1="-13" x2="2.5" y2="-13" stroke="#0284C7" stroke-width="1.1"/>
+    </g>
+    <g class="f-sans" font-size="11.2" fill="#334155">
+      <text x="1020" y="283"><tspan font-weight="bold" fill="#0F172A">Window:</tspan> Birth (D0) → 300 Days (Neonate / Infant)</text>
+      <text x="1020" y="308"><tspan font-weight="bold" fill="#0F172A">Modality:</tspan> 10x Chromium v3 scRNA-seq (CP10k)</text>
+      <text x="1020" y="333"><tspan font-weight="bold" fill="#0F172A">Cells:</tspan> 10,000 alveolar → 3,900 staged (AT2 / AT1)</text>
+      <text x="1020" y="358"><tspan font-weight="bold" fill="#0F172A">Features:</tspan> 19,805 canonical genes · 68 HGNC merges</text>
+    </g>
+    <rect x="1018" y="376" width="274" height="32" rx="6" fill="#F5F3FF" stroke="#7C3AED" stroke-width="0.9" stroke-opacity="0.6"/>
+    <text x="1026" y="396" class="f-sans" font-size="10.6" font-weight="bold" fill="#1E293B">QC: Reference quantile target for adult snRNA</text>
+    
+    <g id="BioArt_Multiome_GEM" transform="translate(1044,454) scale(0.82)">
+      <circle cx="0" cy="0" r="24" fill="url(#gemDropGrad)" fill-opacity="0.88" stroke="#0284C7" stroke-width="1.5"/>
+      <!-- Gel Bead -->
+      <circle cx="-9" cy="-6" r="7.5" fill="#6366F1" stroke="#312E81" stroke-width="1.2"/>
+      <line x1="-2" y1="-8" x2="6" y2="-11" stroke="#312E81" stroke-width="1.1"/>
+      <line x1="-2" y1="-4" x2="7" y2="-4" stroke="#0F766E" stroke-width="1.1"/>
+      <!-- Nucleus with Nucleosome + mRNA -->
+      <ellipse cx="7" cy="6" rx="11" ry="9" fill="#FFFBEB" stroke="#B45309" stroke-width="1.1" stroke-dasharray="2.5,1.5"/>
+      <path d="M 1 5 Q 5 1 9 5 T 15 5" fill="none" stroke="#D97706" stroke-width="1.5"/>
+      <circle cx="5" cy="9" r="2.3" fill="#EC4899"/>
+      <circle cx="11" cy="9" r="2.3" fill="#EC4899"/>
+    </g>
+    <text x="1078" y="448" class="f-mono" font-size="10.2" font-weight="bold" fill="#7C3AED">HGNC-2025 Canonical</text>
+    <text x="1078" y="466" class="f-sans" font-size="10.2" fill="#475569">0 legacy gene aliases</text>
+  </g>
+
+  <g id="Human_Cohort_Card_5" filter="url(#softGlow)">
+    <rect x="1318" y="206" width="338" height="296" rx="10" fill="#FFFFFF" stroke="#BE123C" stroke-width="1.5"/>
+    <rect x="1318" y="206" width="338" height="54" rx="10" fill="#FFF1F2"/>
+    <line x1="1318" y1="260" x2="1656" y2="260" stroke="#BE123C" stroke-width="1.0" stroke-opacity="0.45"/>
+    <text x="1332" y="229" class="f-sans" font-size="13.5" font-weight="bold" fill="#0F172A">5. HuBMAP Adult Multiome</text>
+    <text x="1332" y="248" class="f-sans" font-size="10.8" font-weight="bold" fill="#BE123C">Adult Human Lung SNARE-seq2 Atlas</text>
+    
+    <g id="BioArt_Adult_Lung" transform="translate(1622,234) scale(0.52)">
+      <!-- Left & Right Lung Lobes -->
+      <path d="M -5 -10 C -16 -24 -34 -18 -36 4 C -38 20 -32 30 -18 29 C -8 28 -4 20 -4 8 Z"
+            fill="url(#lungPink)" stroke="#9F1239" stroke-width="1.4"/>
+      <path d="M 5 -10 C 16 -24 34 -18 36 4 C 38 20 32 30 18 29 C 8 28 4 20 4 8 Z"
+            fill="url(#lungPink)" stroke="#9F1239" stroke-width="1.4"/>
+      <!-- Lobar Fissures -->
+      <path d="M -35 6 C -24 8 -14 2 -5 0" fill="none" stroke="#BE123C" stroke-width="0.9" stroke-opacity="0.55"/>
+      <path d="M 35 2 C 24 4 14 0 5 -2" fill="none" stroke="#BE123C" stroke-width="0.9" stroke-opacity="0.55"/>
+      <path d="M 34 15 C 24 16 15 12 5 9" fill="none" stroke="#BE123C" stroke-width="0.9" stroke-opacity="0.55"/>
+      <!-- Trachea & Primary Bronchi -->
+      <path d="M -3 -28 L 3 -28 L 3 -9 L 13 0 L 10 3 L 0 -5 L -10 3 L -13 0 L -3 -9 Z"
+            fill="url(#tracheaBlue)" stroke="#0369A1" stroke-width="1.2"/>
+      <line x1="-2.5" y1="-23" x2="2.5" y2="-23" stroke="#0284C7" stroke-width="1.1"/>
+      <line x1="-2.5" y1="-18" x2="2.5" y2="-18" stroke="#0284C7" stroke-width="1.1"/>
+      <line x1="-2.5" y1="-13" x2="2.5" y2="-13" stroke="#0284C7" stroke-width="1.1"/>
+    </g>
+    <g class="f-sans" font-size="11.2" fill="#334155">
+      <text x="1332" y="283"><tspan font-weight="bold" fill="#0F172A">Window:</tspan> 23.8, 25.0, 49.0 &amp; 56.8 yr Donors (T4)</text>
+      <text x="1332" y="308"><tspan font-weight="bold" fill="#0F172A">Modality:</tspan> Paired Adult snRNA + snATAC-seq Nuclei</text>
+      <text x="1332" y="333"><tspan font-weight="bold" fill="#0F172A">Cells:</tspan> 2,889 snRNA (1,817 prior) + 11,486 snATAC</text>
+      <text x="1332" y="358"><tspan font-weight="bold" fill="#0F172A">Features:</tspan> 20,475 ATAC gene-activity loci · RAS + AT2/1</text>
+    </g>
+    <rect x="1330" y="376" width="314" height="32" rx="6" fill="#FFF1F2" stroke="#BE123C" stroke-width="0.9" stroke-opacity="0.6"/>
+    <text x="1338" y="396" class="f-sans" font-size="10.6" font-weight="bold" fill="#1E293B">QC: Monotonic quantile z→CP10k + ATAC rescue</text>
+    
+    <g id="BioArt_Multiome_GEM" transform="translate(1356,454) scale(0.82)">
+      <circle cx="0" cy="0" r="24" fill="url(#gemDropGrad)" fill-opacity="0.88" stroke="#0284C7" stroke-width="1.5"/>
+      <!-- Gel Bead -->
+      <circle cx="-9" cy="-6" r="7.5" fill="#6366F1" stroke="#312E81" stroke-width="1.2"/>
+      <line x1="-2" y1="-8" x2="6" y2="-11" stroke="#312E81" stroke-width="1.1"/>
+      <line x1="-2" y1="-4" x2="7" y2="-4" stroke="#0F766E" stroke-width="1.1"/>
+      <!-- Nucleus with Nucleosome + mRNA -->
+      <ellipse cx="7" cy="6" rx="11" ry="9" fill="#FFFBEB" stroke="#B45309" stroke-width="1.1" stroke-dasharray="2.5,1.5"/>
+      <path d="M 1 5 Q 5 1 9 5 T 15 5" fill="none" stroke="#D97706" stroke-width="1.5"/>
+      <circle cx="5" cy="9" r="2.3" fill="#EC4899"/>
+      <circle cx="11" cy="9" r="2.3" fill="#EC4899"/>
+    </g>
+    <text x="1390" y="448" class="f-mono" font-size="10.2" font-weight="bold" fill="#BE123C">HGNC-2025 Canonical</text>
+    <text x="1390" y="466" class="f-sans" font-size="10.2" fill="#475569">0 legacy gene aliases</text>
+  </g>
+
+  <g id="Panel_B_Cellular_Composition">
+    <rect x="24" y="538" width="996" height="590" rx="12" fill="#FBF9F5" stroke="#D6D3C9" stroke-width="1.4" filter="url(#cardShadow)"/>
+    <circle cx="50" cy="564" r="13" fill="#0F766E"/>
+    <text x="50" y="569" text-anchor="middle" class="f-sans" font-size="13.5" font-weight="bold" fill="#FFFFFF">B</text>
+    <text x="72" y="569" class="f-sans" font-size="16" font-weight="bold" fill="#0F172A">Harmonized Human Epithelial Composition, Doublet Hygiene &amp; Cellular Morphology</text>
+
+    <!-- Quantitative Hygiene & Matrix Funnel Strip -->
+    <rect x="44" y="586" width="956" height="74" rx="9" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.2"/>
+    <g class="f-sans">
+      <rect x="56" y="598" width="198" height="50" rx="7" fill="#EFF6FF" stroke="#3B82F6" stroke-width="1.1"/>
+      <text x="155" y="619" text-anchor="middle" font-size="12" font-weight="bold" fill="#1E3A8A">Staged Epithelial Pool</text>
+      <text x="155" y="638" text-anchor="middle" font-size="11" fill="#334155">11,059 cells × 17,049 genes</text>
+
+      <line x1="258" y1="623" x2="288" y2="623" stroke="#475569" stroke-width="1.8" marker-end="url(#arrowSlate)"/>
+
+      <rect x="294" y="598" width="256" height="50" rx="7" fill="#FEF2F2" stroke="#DC2626" stroke-width="1.1"/>
+      <text x="422" y="619" text-anchor="middle" font-size="12" font-weight="bold" fill="#991B1B">Off-Lineage Doublet Purge (-803)</text>
+      <text x="422" y="638" text-anchor="middle" font-size="10.4" fill="#7F1D1D">PTPRC+ · PECAM1+ · COL1A1+ · WT1+</text>
+
+      <line x1="554" y1="623" x2="584" y2="623" stroke="#0F766E" stroke-width="1.8" marker-end="url(#arrowTeal)"/>
+
+      <rect x="590" y="598" width="396" height="50" rx="7" fill="#ECFDF5" stroke="#059669" stroke-width="1.3"/>
+      <text x="788" y="619" text-anchor="middle" font-size="12.5" font-weight="bold" fill="#065F46">Clean scMagnify Human Continuum: 10,256 Cells</text>
+      <text x="788" y="638" text-anchor="middle" font-size="10.6" fill="#047857">+ 427,057 scTHS-ATAC Peaks + 11,486 Adult snATAC Nuclei</text>
+    </g>
+
+    <!-- 4 BioRender-Style Epithelial Cell Type Cards (2x2 Grid) -->
+    <!-- Card 1: Distal Tip Bud Progenitor -->
+    <g id="CellCard_Distal_Tip" filter="url(#softGlow)">
+      <rect x="44" y="676" width="468" height="206" rx="10" fill="#FFFFFF" stroke="#4F46E5" stroke-width="1.4"/>
+      <rect x="44" y="676" width="468" height="34" rx="10" fill="#EEF2FF"/>
+      <text x="60" y="698" class="f-sans" font-size="13" font-weight="bold" fill="#312E81">1. Multipotent Distal_Tip Progenitor (n = 4,401 · 42.9%)</text>
+      <!-- BioArt Columnar Bud-Tip Cell -->
+      <g transform="translate(106,792)">
+        <rect x="-36" y="-56" width="72" height="106" rx="22" fill="url(#tipCellGrad)" stroke="#312E81" stroke-width="1.6"/>
+        <ellipse cx="0" cy="4" rx="22" ry="28" fill="#EEF2FF" fill-opacity="0.88" stroke="#312E81" stroke-width="1.3"/>
+        <circle cx="-6" cy="-2" r="5" fill="#4F46E5"/>
+        <path d="M -14 10 Q 0 2 14 12" fill="none" stroke="#4F46E5" stroke-width="1.6"/>
+        <text x="0" y="66" text-anchor="middle" class="f-sans" font-size="9.8" font-weight="bold" fill="#312E81">Open Euchromatin</text>
+      </g>
+      <g class="f-sans" font-size="11.2" fill="#334155">
+        <text x="172" y="732"><tspan font-weight="bold" fill="#0F172A">Anatomy:</tspan> Pseudoglandular/canalicular branching bud tips</text>
+        <text x="172" y="756"><tspan font-weight="bold" fill="#0F172A">Markers:</tspan> <tspan class="f-mono" font-size="10.5" fill="#3730A3">SOX9+, TESC+, CPM+, SFTA3+, FGFR2+, LGR5+</tspan></text>
+        <text x="172" y="780"><tspan font-weight="bold" fill="#0F172A">Master TFs:</tspan> <tspan font-style="italic" font-weight="bold">SOX9, HMGA2, MYCN, ETV5, FOXA2, NKX2-1</tspan></text>
+        <text x="172" y="804"><tspan font-weight="bold" fill="#0F172A">Potency:</tspan> Tri-lineage root → AT2, AT1 &amp; distal airway</text>
+        <text x="172" y="828"><tspan font-weight="bold" fill="#0F172A">Adult State:</tspan> Extinct postnatally (target of AT2 reversal)</text>
+      </g>
+    </g>
+
+    <!-- Card 2: Alveolar Type 2 (AT2) -->
+    <g id="CellCard_AT2" filter="url(#softGlow)">
+      <rect x="532" y="676" width="468" height="206" rx="10" fill="#FFFFFF" stroke="#059669" stroke-width="1.4"/>
+      <rect x="532" y="676" width="468" height="34" rx="10" fill="#ECFDF5"/>
+      <text x="548" y="698" class="f-sans" font-size="13" font-weight="bold" fill="#065F46">2. Alveolar Type 2 · AT2 Surfactant Stem Cell (n = 2,047 · 20.0%)</text>
+      <!-- BioArt Cuboidal AT2 Cell with Lamellar Bodies & Microvilli -->
+      <g transform="translate(594,792)">
+        <path d="M -36 -40 Q -30 -50 -24 -40 Q -18 -50 -12 -40 Q -6 -50 0 -40 Q 6 -50 12 -40 Q 18 -50 24 -40 Q 30 -50 36 -40 L 38 40 Q 38 50 26 50 L -26 50 Q -38 50 -38 40 Z"
+              fill="url(#at2CellGrad)" stroke="#065F46" stroke-width="1.6"/>
+        <circle cx="0" cy="14" r="18" fill="#ECFDF5" stroke="#065F46" stroke-width="1.3"/>
+        <!-- Golden Surfactant Lamellar Bodies -->
+        <circle cx="-18" cy="-16" r="8" fill="#FDE68A" stroke="#B45309" stroke-width="1.2"/>
+        <circle cx="-18" cy="-16" r="4" fill="none" stroke="#B45309" stroke-width="0.9"/>
+        <circle cx="17" cy="-14" r="8.5" fill="#FDE68A" stroke="#B45309" stroke-width="1.2"/>
+        <circle cx="17" cy="-14" r="4.2" fill="none" stroke="#B45309" stroke-width="0.9"/>
+        <circle cx="20" cy="18" r="6.5" fill="#FDE68A" stroke="#B45309" stroke-width="1.1"/>
+        <text x="0" y="66" text-anchor="middle" class="f-sans" font-size="9.8" font-weight="bold" fill="#065F46">Lamellar Bodies</text>
+      </g>
+      <g class="f-sans" font-size="11.2" fill="#334155">
+        <text x="656" y="732"><tspan font-weight="bold" fill="#0F172A">Anatomy:</tspan> Cuboidal corner niche cell; surfactant secretion</text>
+        <text x="656" y="756"><tspan font-weight="bold" fill="#0F172A">Markers:</tspan> <tspan class="f-mono" font-size="9.6" fill="#065F46">SFTPC+, SFTPB+, SFTPA1+, ABCA3+, LAMP3+, HTII-280+</tspan></text>
+        <text x="656" y="780"><tspan font-weight="bold" fill="#0F172A">Master TFs:</tspan> <tspan font-style="italic" font-weight="bold">ETV5, CEBPD, CEBPA, TFCP2L1, NKX2-1, STAT3</tspan></text>
+        <text x="656" y="804"><tspan font-weight="bold" fill="#0F172A">Adult Lock:</tspan> <tspan font-style="italic">CD74 / CD44 / NR3C1 → CEBPD</tspan> quiescence gate</text>
+        <text x="656" y="828"><tspan font-weight="bold" fill="#0F172A">Role:</tspan> Starting somatic cell for partial tip reprogramming</text>
+      </g>
+    </g>
+
+    <!-- Card 3: Alveolar Type 1 (AT1) -->
+    <g id="CellCard_AT1" filter="url(#softGlow)">
+      <rect x="44" y="898" width="468" height="212" rx="10" fill="#FFFFFF" stroke="#9F1239" stroke-width="1.4"/>
+      <rect x="44" y="898" width="468" height="34" rx="10" fill="#FFF1F2"/>
+      <text x="60" y="920" class="f-sans" font-size="13" font-weight="bold" fill="#881337">3. Alveolar Type 1 · AT1 Gas-Exchange Cell (n = 1,955 · 19.1%)</text>
+      <!-- BioArt Ultra-Thin Squamous AT1 + Capillary -->
+      <g transform="translate(106,1008)">
+        <path d="M -46 8 C -34 6 -20 -22 0 -22 C 20 -22 34 6 46 8 L 46 16 C 28 16 18 6 0 6 C -18 6 -28 16 -46 16 Z"
+              fill="url(#at1CellGrad)" stroke="#831843" stroke-width="1.5"/>
+        <ellipse cx="0" cy="-9" rx="15" ry="8" fill="#FCE7F3" stroke="#831843" stroke-width="1.2"/>
+        <!-- Underlying Capillary & RBC -->
+        <rect x="-44" y="20" width="88" height="16" rx="8" fill="#FEE2E2" stroke="#DC2626" stroke-width="1.1"/>
+        <ellipse cx="-14" cy="28" rx="9" ry="4.5" fill="#EF4444"/>
+        <ellipse cx="16" cy="28" rx="9" ry="4.5" fill="#EF4444"/>
+        <text x="0" y="54" text-anchor="middle" class="f-sans" font-size="9.8" font-weight="bold" fill="#881337">0.2 µm Blood–Gas Barrier</text>
+      </g>
+      <g class="f-sans" font-size="11.2" fill="#334155">
+        <text x="172" y="954"><tspan font-weight="bold" fill="#0F172A">Anatomy:</tspan> Squamous sheets covering &gt;95% alveolar surface</text>
+        <text x="172" y="978"><tspan font-weight="bold" fill="#0F172A">Markers:</tspan> <tspan class="f-mono" font-size="10.5" fill="#9F1239">AGER+, CAV1+, PDPN+, CLIC5+, EMP2+, RTKN2+</tspan></text>
+        <text x="172" y="1002"><tspan font-weight="bold" fill="#0F172A">Master TFs:</tspan> <tspan font-style="italic" font-weight="bold">HOPX, MYRF, TEAD1, NR3C2, YAP1/WWTR1</tspan></text>
+        <text x="172" y="1026"><tspan font-weight="bold" fill="#0F172A">Chromatin:</tspan> AT1-restricted <tspan class="f-mono" font-size="10.3">chr6 AGER</tspan> &amp; <tspan class="f-mono" font-size="10.3">TEAD1</tspan> snATAC</text>
+        <text x="172" y="1050"><tspan font-weight="bold" fill="#0F172A">Assay Gate:</tspan> Clonal Arm B readout proving tip bi-potency</text>
+      </g>
+    </g>
+
+    <!-- Card 4: Club / Secretory & Human RAS -->
+    <g id="CellCard_Club_RAS" filter="url(#softGlow)">
+      <rect x="532" y="898" width="468" height="212" rx="10" fill="#FFFFFF" stroke="#B45309" stroke-width="1.4"/>
+      <rect x="532" y="898" width="468" height="34" rx="10" fill="#FFFBEB"/>
+      <text x="548" y="920" class="f-sans" font-size="13" font-weight="bold" fill="#92400E">4. Bronchiolar Club &amp; Human SCGB3A2+ RAS (n = 1,853 · 18.1%)</text>
+      <!-- BioArt Dome-Apex Secretory Club/RAS Cell -->
+      <g transform="translate(594,1008)">
+        <path d="M -32 42 L -32 -22 C -32 -48 32 -48 32 -22 L 32 42 Z"
+              fill="url(#clubCellGrad)" stroke="#92400E" stroke-width="1.6"/>
+        <circle cx="0" cy="14" r="16" fill="#FFFBEB" stroke="#92400E" stroke-width="1.2"/>
+        <circle cx="-12" cy="-22" r="5" fill="#D97706"/>
+        <circle cx="0" cy="-27" r="5.5" fill="#B45309"/>
+        <circle cx="13" cy="-21" r="5" fill="#D97706"/>
+        <circle cx="-5" cy="-12" r="4.2" fill="#F59E0B"/>
+        <circle cx="9" cy="-11" r="4.2" fill="#F59E0B"/>
+        <text x="0" y="60" text-anchor="middle" class="f-sans" font-size="9.8" font-weight="bold" fill="#92400E">Secretory Granules</text>
+      </g>
+      <g class="f-sans" font-size="11.2" fill="#334155">
+        <text x="660" y="954"><tspan font-weight="bold" fill="#0F172A">Anatomy:</tspan> Conducting airway + human respiratory bronchiole</text>
+        <text x="660" y="978"><tspan font-weight="bold" fill="#0F172A">Markers:</tspan> <tspan class="f-mono" font-size="10.5" fill="#92400E">SCGB1A1+, SCGB3A2+, MUC5B+, CYP2F1+, WFDC2+</tspan></text>
+        <text x="660" y="1002"><tspan font-weight="bold" fill="#0F172A">Club Core:</tspan> <tspan font-style="italic" font-weight="bold">SPDEF</tspan> (47/0/0 pure), <tspan font-style="italic" font-weight="bold">HEY1, SOX2, XBP1, HES1</tspan></text>
+        <text x="660" y="1026"><tspan font-weight="bold" fill="#0F172A">Human RAS:</tspan> <tspan font-style="italic" font-weight="bold">EHF + NKX2-1</tspan> co-bind <tspan class="f-mono" font-size="10.3">SCGB3A2</tspan> (human-specific)</text>
+        <text x="660" y="1050"><tspan font-weight="bold" fill="#0F172A">Safety Gate:</tspan> Exclude <tspan class="f-mono" font-size="10.3">SOX2+/KRT5+ &lt; 5%</tspan> (blocks OSKM drift)</text>
+      </g>
+    </g>
+  </g>
+
+  <g id="Panel_C_Mouse_and_Benchmarks">
+    <rect x="1038" y="538" width="618" height="590" rx="12" fill="#F6F5FA" stroke="#D8D4EC" stroke-width="1.4" filter="url(#cardShadow)"/>
+    <circle cx="1064" cy="564" r="13" fill="#4F46E5"/>
+    <text x="1064" y="569" text-anchor="middle" class="f-sans" font-size="13.5" font-weight="bold" fill="#FFFFFF">C</text>
+    <text x="1086" y="569" class="f-sans" font-size="15.5" font-weight="bold" fill="#0F172A">Cross-Species Mouse Multiomes &amp; Method Benchmarks</text>
+
+    <!-- Mouse Developmental Lung Continuum Card -->
+    <g id="Mouse_Lung_Subpanel" filter="url(#softGlow)">
+      <rect x="1056" y="586" width="582" height="288" rx="10" fill="#FFFFFF" stroke="#6366F1" stroke-width="1.4"/>
+      <rect x="1056" y="586" width="582" height="38" rx="10" fill="#EEF2FF"/>
+      <text x="1072" y="610" class="f-sans" font-size="13.2" font-weight="bold" fill="#312E81">Mouse Developmental Lung Continuum (mm10 / GRCm38 · E12.5 → P3 / 7 wk)</text>
+      <!-- BioArt Mouse Silhouette + Lung Icon -->
+      <g id="BioArt_Mouse_Icon" transform="translate(1576,654)">
+        <ellipse cx="0" cy="8" rx="28" ry="18" fill="#E2E8F0" stroke="#475569" stroke-width="1.4"/>
+        <circle cx="-24" cy="2" r="11" fill="#E2E8F0" stroke="#475569" stroke-width="1.4"/>
+        <circle cx="-19" cy="-8" r="6.5" fill="#FBCFE8" stroke="#475569" stroke-width="1.2"/>
+        <circle cx="-28" cy="1" r="1.8" fill="#0F172A"/>
+        <path d="M 28 12 Q 44 18 40 30" fill="none" stroke="#F472B6" stroke-width="2.0" stroke-linecap="round"/>
+        
+    <g id="BioArt_Adult_Lung" transform="translate(-2,8) scale(0.34)">
+      <!-- Left & Right Lung Lobes -->
+      <path d="M -5 -10 C -16 -24 -34 -18 -36 4 C -38 20 -32 30 -18 29 C -8 28 -4 20 -4 8 Z"
+            fill="url(#lungPink)" stroke="#9F1239" stroke-width="1.4"/>
+      <path d="M 5 -10 C 16 -24 34 -18 36 4 C 38 20 32 30 18 29 C 8 28 4 20 4 8 Z"
+            fill="url(#lungPink)" stroke="#9F1239" stroke-width="1.4"/>
+      <!-- Lobar Fissures -->
+      <path d="M -35 6 C -24 8 -14 2 -5 0" fill="none" stroke="#BE123C" stroke-width="0.9" stroke-opacity="0.55"/>
+      <path d="M 35 2 C 24 4 14 0 5 -2" fill="none" stroke="#BE123C" stroke-width="0.9" stroke-opacity="0.55"/>
+      <path d="M 34 15 C 24 16 15 12 5 9" fill="none" stroke="#BE123C" stroke-width="0.9" stroke-opacity="0.55"/>
+      <!-- Trachea & Primary Bronchi -->
+      <path d="M -3 -28 L 3 -28 L 3 -9 L 13 0 L 10 3 L 0 -5 L -10 3 L -13 0 L -3 -9 Z"
+            fill="url(#tracheaBlue)" stroke="#0369A1" stroke-width="1.2"/>
+      <line x1="-2.5" y1="-23" x2="2.5" y2="-23" stroke="#0284C7" stroke-width="1.1"/>
+      <line x1="-2.5" y1="-18" x2="2.5" y2="-18" stroke="#0284C7" stroke-width="1.1"/>
+      <line x1="-2.5" y1="-13" x2="2.5" y2="-13" stroke="#0284C7" stroke-width="1.1"/>
+    </g>
+      </g>
+      <g class="f-sans" font-size="11.2" fill="#334155">
+        <text x="1072" y="644">• <tspan font-weight="bold" fill="#0F172A">scRNA Epithelial Continuum (n = 4,084 cells):</tspan> E12.5, E14.5, E17.5 &amp; P3</text>
+        <text x="1084" y="663" font-size="10.6" fill="#475569">(Zepp et al. GSE149563 · Negretti et al. GSE165063 · Hurskainen et al. 2021)</text>
+        <text x="1072" y="688">• <tspan font-weight="bold" fill="#0F172A">Paired 10x Multiome Chromatin (GSE324638):</tspan> E14.5 &amp; E17.5 distal lung</text>
+        <text x="1084" y="707" font-size="10.6" fill="#475569"><tspan class="f-mono" fill="#3730A3">163,878 mm10 ATAC peaks</tspan> + GSE247130 P9 &amp; 7-wk adult ATAC annotations</text>
+        <text x="1072" y="732">• <tspan font-weight="bold" fill="#0F172A">Spliced / Unspliced Velocity Multiome:</tspan> <tspan class="f-mono" font-size="10.5">mouse_after_regvelo.h5ad</tspan> (n = 650)</text>
+        <text x="1084" y="751" font-size="10.6" fill="#475569">Independent-seed VelocityKernel vs PseudotimeKernel: <tspan font-weight="bold" fill="#065F46">Spearman ρ = 0.878 (p = 2.65e-16)</tspan></text>
+        <text x="1072" y="776">• <tspan font-weight="bold" fill="#0F172A">Prior Static &amp; Perturbation Baselines:</tspan> <tspan class="f-mono" font-size="10.4">CO_AT1/AT2/Club_edges.csv</tspan> &amp; <tspan class="f-mono" font-size="10.4">rss_per_celltype</tspan></text>
+      </g>
+      <rect x="1072" y="794" width="550" height="64" rx="8" fill="#F8FAFC" stroke="#CBD5E1" stroke-width="1.0"/>
+      <text x="1086" y="816" class="f-sans" font-size="11.2" font-weight="bold" fill="#1E293B">Evolutionary Conservation &amp; Anatomical Divergence (71 1:1 MGI↔HGNC Orthologs):</text>
+      <text x="1086" y="836" class="f-sans" font-size="10.6" fill="#334155">Conserved: <tspan font-style="italic" font-weight="bold">Nkx2-1, Etv5</tspan> (#1 AT2 RSS 0.570), <tspan font-style="italic" font-weight="bold">Sox9, Hmga2, Cebpa, Tfcp2l1, Hopx, Tead1</tspan></text>
+      <text x="1086" y="852" class="f-sans" font-size="10.6" fill="#9F1239">Divergent: Mice lack respiratory bronchioles → <tspan font-style="italic" font-weight="bold">Ehf</tspan> alveolar activity = 0.000 (human RAS bridge)</text>
+    </g>
+
+    <!-- Preprint Method Reproduction Benchmarks -->
+    <g id="Benchmark_Datasets_Subpanel" filter="url(#softGlow)">
+      <rect x="1056" y="892" width="582" height="218" rx="10" fill="#FFFFFF" stroke="#0D9488" stroke-width="1.4"/>
+      <rect x="1056" y="892" width="582" height="38" rx="10" fill="#F0FDFA"/>
+      <text x="1072" y="916" class="f-sans" font-size="13.2" font-weight="bold" fill="#115E59">scMagnify Preprint Reproduction Multiomes (Zenodo Record 17440841)</text>
+
+      <rect x="1072" y="942" width="268" height="152" rx="8" fill="#FFF7ED" stroke="#EA580C" stroke-width="1.1"/>
+      <text x="1084" y="963" class="f-sans" font-size="12" font-weight="bold" fill="#9A3412">1. Human CD34+ Hematopoiesis</text>
+      <text x="1084" y="982" class="f-sans" font-size="10.6" fill="#334155">• 10x Multiome (hg38): <tspan font-weight="bold">n = 6,881 cells</tspan></text>
+      <text x="1084" y="1001" class="f-sans" font-size="10.6" fill="#334155">• Branches: <tspan class="f-mono" font-size="10">HSC → CLP / Ery / Mono</tspan></text>
+      <text x="1084" y="1020" class="f-sans" font-size="10.6" fill="#334155">• Basal: <tspan font-weight="bold">1,058,186 TF–cCRE–TG</tspan> triples</text>
+      <text x="1084" y="1039" class="f-sans" font-size="10.6" fill="#065F46">• 3-seed Jaccard: <tspan font-weight="bold">0.803</tspan> (4.30× inter)</text>
+      <text x="1084" y="1058" class="f-sans" font-size="10.6" fill="#065F46">• ChIP/Perturb fold: <tspan font-weight="bold">2.43× vs 2.17×</tspan></text>
+      <text x="1084" y="1077" class="f-sans" font-size="10.6" fill="#065F46">• Hub–Lag ρ = <tspan font-weight="bold">+0.438 (p = 2.87e-12)</tspan></text>
+
+      <rect x="1354" y="942" width="268" height="152" rx="8" fill="#F0FDF4" stroke="#16A34A" stroke-width="1.1"/>
+      <text x="1366" y="963" class="f-sans" font-size="12" font-weight="bold" fill="#166534">2. Mouse E15.5 Pancreas</text>
+      <text x="1366" y="982" class="f-sans" font-size="10.6" fill="#334155">• Bastidas-Ponce scRNA (mm10): <tspan font-weight="bold">3,696 cells</tspan></text>
+      <text x="1366" y="1001" class="f-sans" font-size="10.6" fill="#334155">• Spliced / Unspliced RNA Velocity</text>
+      <text x="1366" y="1020" class="f-sans" font-size="10.6" fill="#334155">• Endocrine: <tspan class="f-mono" font-size="10">EP → Alpha / Beta</tspan></text>
+      <text x="1366" y="1039" class="f-sans" font-size="10.6" fill="#166534">• Drivers: <tspan font-style="italic">Isl1, Mafb, Pax6, Neurog3</tspan></text>
+      <text x="1366" y="1058" class="f-sans" font-size="10.6" fill="#166534">• Surface RTF: <tspan font-weight="bold">278 pairs (BH q &lt; 0.05)</tspan></text>
+      <text x="1366" y="1077" class="f-sans" font-size="10.6" fill="#166534">• <tspan font-style="italic">FGFR2→SOX9, KIT→NEUROG3, GIPR→PAX6</tspan></text>
+    </g>
+  </g>
+</svg>

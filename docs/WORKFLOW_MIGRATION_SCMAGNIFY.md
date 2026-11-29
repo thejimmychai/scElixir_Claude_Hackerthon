@@ -5,7 +5,16 @@
 
 ---
 
-## 1. End-to-End Pipeline Architecture
+## 1. End-to-End Pipeline Architecture & Referenced Databases (`STAR-Methods M1`–`M3`)
+
+Publication-grade Cell Press / BioRender / NIH-BioArt schematics documenting dataset provenance, algorithmic architecture, and all 10 referenced knowledgebases are generated reproducibly in **both `300-DPI .png` and natively editable layered `.svg`** via [`04_generate_materials_methods_illustrations.py`](file:///home/antigravity/thejimmychai/scMagnify-private/scelixir_lung/04_generate_materials_methods_illustrations.py):
+- **Plate M1 (Multiome Cohorts & Cellular Composition)**: [`.png`](file:///home/antigravity/thejimmychai/scMagnify-private/scelixir_lung/figures/fig_mm1_multiome_cohorts_and_composition.png) · [editable `.svg`](file:///home/antigravity/thejimmychai/scMagnify-private/scelixir_lung/figures/fig_mm1_multiome_cohorts_and_composition.svg)
+- **Plate M2 (4-Stage Multiomic Inference & Reprogramming Pipeline)**: [`.png`](file:///home/antigravity/thejimmychai/scMagnify-private/scelixir_lung/figures/fig_mm2_inference_architecture_and_pipeline.png) · [editable `.svg`](file:///home/antigravity/thejimmychai/scMagnify-private/scelixir_lung/figures/fig_mm2_inference_architecture_and_pipeline.svg)
+- **Plate M3 (10 Referenced Databases & 14-Package Container Stack)**: [`.png`](file:///home/antigravity/thejimmychai/scMagnify-private/scelixir_lung/figures/fig_mm3_reference_databases_and_knowledge_graph.png) · [editable `.svg`](file:///home/antigravity/thejimmychai/scMagnify-private/scelixir_lung/figures/fig_mm3_reference_databases_and_knowledge_graph.svg)
+
+![STAR Methods Plate M2: Multiomic Dynamic GRN Inference & Developmental Reversal Architecture](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/98082283-d788-4161-8501-f5b17b2d310d/fig_mm2_inference_architecture_and_pipeline.png)
+
+![STAR Methods Plate M3: Referenced Databases, Motif Libraries, Signaling Priors & Reproducible Software Ecosystem](/home/antigravity/.gemini/jetski/brain/v1/default/jetski_remote_agents_3p_devbox/98082283-d788-4161-8501-f5b17b2d310d/fig_mm3_reference_databases_and_knowledge_graph.png)
 
 ```mermaid
 flowchart LR

@@ -1,0 +1,426 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1680 1150" width="1680" height="1150">
+
+  <defs>
+    <filter id="cardShadow" x="-4%" y="-4%" width="108%" height="112%">
+      <feDropShadow dx="0" dy="2" stdDeviation="3" flood-color="#0F172A" flood-opacity="0.065"/>
+    </filter>
+    <filter id="softGlow" x="-8%" y="-8%" width="116%" height="116%">
+      <feDropShadow dx="0" dy="1.5" stdDeviation="2" flood-color="#1E293B" flood-opacity="0.09"/>
+    </filter>
+
+    <!-- BioRender / NIH-BioArt Organ & Cell Gradients -->
+    <linearGradient id="hdrNavy" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0F172A"/>
+      <stop offset="55%" stop-color="#1E293B"/>
+      <stop offset="100%" stop-color="#1E3A5F"/>
+    </linearGradient>
+    <radialGradient id="lungPink" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FFE4E8"/>
+      <stop offset="55%" stop-color="#F6A6B2"/>
+      <stop offset="100%" stop-color="#D96B7C"/>
+    </radialGradient>
+    <linearGradient id="tracheaBlue" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#E0F2FE"/>
+      <stop offset="50%" stop-color="#7DD3FC"/>
+      <stop offset="100%" stop-color="#38BDF8"/>
+    </linearGradient>
+    <radialGradient id="tipCellGrad" cx="38%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#E0E7FF"/>
+      <stop offset="60%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#3730A3"/>
+    </radialGradient>
+    <radialGradient id="at2CellGrad" cx="38%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#D1FAE5"/>
+      <stop offset="60%" stop-color="#34D399"/>
+      <stop offset="100%" stop-color="#065F46"/>
+    </radialGradient>
+    <radialGradient id="at1CellGrad" cx="45%" cy="40%" r="65%">
+      <stop offset="0%" stop-color="#FCE7F3"/>
+      <stop offset="60%" stop-color="#EC4899"/>
+      <stop offset="100%" stop-color="#831843"/>
+    </radialGradient>
+    <radialGradient id="clubCellGrad" cx="40%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#FEF3C7"/>
+      <stop offset="60%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#92400E"/>
+    </radialGradient>
+    <radialGradient id="gemDropGrad" cx="35%" cy="30%" r="70%">
+      <stop offset="0%" stop-color="#F0F9FF"/>
+      <stop offset="65%" stop-color="#BAE6FD"/>
+      <stop offset="100%" stop-color="#0284C7"/>
+    </radialGradient>
+    <radialGradient id="matrigelGrad" cx="50%" cy="65%" r="65%">
+      <stop offset="0%" stop-color="#FDF2F8"/>
+      <stop offset="70%" stop-color="#FBCFE8"/>
+      <stop offset="100%" stop-color="#F472B6"/>
+    </radialGradient>
+    <linearGradient id="dbTeal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#0D9488"/>
+      <stop offset="50%" stop-color="#2DD4BF"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="dbIndigo" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3730A3"/>
+      <stop offset="50%" stop-color="#818CF8"/>
+      <stop offset="100%" stop-color="#312E81"/>
+    </linearGradient>
+    <linearGradient id="dbAmber" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#B45309"/>
+      <stop offset="50%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#92400E"/>
+    </linearGradient>
+    <linearGradient id="dbPlum" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#86198F"/>
+      <stop offset="50%" stop-color="#E879F9"/>
+      <stop offset="100%" stop-color="#701A75"/>
+    </linearGradient>
+    <linearGradient id="timelineGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#3730A3"/>
+      <stop offset="34%" stop-color="#0D9488"/>
+      <stop offset="68%" stop-color="#D97706"/>
+      <stop offset="100%" stop-color="#9F1239"/>
+    </linearGradient>
+
+    <!-- Crisp Vector Arrowheads -->
+    <marker id="arrowSlate" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#475569"/>
+    </marker>
+    <marker id="arrowIndigo" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#3730A3"/>
+    </marker>
+    <marker id="arrowTeal" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#0F766E"/>
+    </marker>
+    <marker id="arrowAmber" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#B45309"/>
+    </marker>
+    <marker id="arrowCrimson" viewBox="0 0 10 10" refX="8.5" refY="5" markerWidth="6.5" markerHeight="6.5" orient="auto-start-reverse">
+      <path d="M 0 1.5 L 9 5 L 0 8.5 z" fill="#9F1239"/>
+    </marker>
+  </defs>
+  <style>
+    .f-sans { font-family: Arial, 'Helvetica Neue', Helvetica, sans-serif; }
+    .f-mono { font-family: 'DejaVu Sans Mono', Consolas, monospace; }
+  </style>
+
+<rect id="Background" x="0" y="0" width="1680" height="1150" fill="#FFFFFF"/>
+
+  <g id="Header_Banner">
+    <rect x="24" y="18" width="1632" height="68" rx="10" fill="url(#hdrNavy)" filter="url(#cardShadow)"/>
+    <rect x="42" y="33" width="138" height="24" rx="5" fill="#FBBF24" fill-opacity="0.20" stroke="#FBBF24" stroke-width="1"/>
+    <text x="111" y="49" text-anchor="middle" class="f-sans" font-size="11.5" font-weight="bold" fill="#FDE68A" letter-spacing="0.8">STAR METHODS · M3</text>
+    <text x="196" y="47" class="f-sans" font-size="20" font-weight="bold" fill="#FFFFFF">Referenced Databases, Motif Libraries, Signaling Priors &amp; Reproducible Software Ecosystem</text>
+    <text x="196" y="70" class="f-sans" font-size="12.5" fill="#CBD5E1">10 Curated Biological Knowledgebases Mapped Directly to Each Analytical Module + 14-Package Containerized Pipeline (scmagnify-scelixir:1.0)</text>
+  </g>
+
+  <g id="Column_Headers" class="f-sans" font-size="13.5" font-weight="bold">
+    <rect x="32" y="100" width="408" height="30" rx="6" fill="#CCFBF1" stroke="#0F766E" stroke-width="1"/>
+    <text x="236" y="120" text-anchor="middle" fill="#115E59">Tiers I–II · Genomic, Nomenclature, Motif &amp; ChIP Priors</text>
+
+    <rect x="492" y="100" width="696" height="30" rx="6" fill="#E2E8F0" stroke="#475569" stroke-width="1"/>
+    <text x="840" y="120" text-anchor="middle" fill="#0F172A">Analytical Modules Consuming Reference Priors (Data-Flow Spine)</text>
+
+    <rect x="1240" y="100" width="408" height="30" rx="6" fill="#FEF3C7" stroke="#B45309" stroke-width="1"/>
+    <text x="1444" y="120" text-anchor="middle" fill="#92400E">Tiers III–IV · Signaling, Ontology, Chemical &amp; FM Priors</text>
+  </g>
+
+  <g id="DB1_GENCODE" filter="url(#softGlow)">
+    <rect x="32" y="142" width="408" height="152" rx="10" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.4"/>
+    <rect x="32" y="142" width="408" height="32" rx="10" fill="#F0FDFA"/>
+    <text x="46" y="163" class="f-sans" font-size="12.4" font-weight="bold" fill="#0F172A">1. GENCODE / 10x CellRanger GTF</text>
+    
+    <g id="DB_Cylinder_GTF">
+      <path d="M 46 192.5 L 46 241.5 A 26.0 6.5 0 0 0 98 241.5 L 98 192.5 Z"
+            fill="url(#dbTeal)" stroke="#0F766E" stroke-width="1.2"/>
+      <ellipse cx="72.0" cy="192.5" rx="26.0" ry="6.5" fill="#FFFFFF" fill-opacity="0.32" stroke="#0F766E" stroke-width="1.2"/>
+      <path d="M 46 202.5 A 26.0 6.5 0 0 0 98 202.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.0"/>
+      <text x="72.0" y="222.0" text-anchor="middle" class="f-sans" font-size="9.5" font-weight="bold" fill="#FFFFFF">GTF</text>
+    </g>
+    <g class="f-sans" font-size="10.4" fill="#334155">
+      <text x="110" y="198" font-weight="bold" fill="#0F766E">GRCh38 (hg38) &amp; GRCm38 (mm10) Reference</text>
+      <text x="110" y="218" class="f-mono" font-size="9.6" fill="#475569">hg38.cellranger.gtf.gz · mm10.cellranger.gtf.gz</text>
+      <text x="110" y="240">Canonical TSS &amp; exon models → ±100 kb cis-window &amp;</text>
+      <text x="110" y="257">GenomeViewer</text>
+    </g>
+  </g>
+  <line x1="442" y1="218" x2="490" y2="218" stroke="#0F766E" stroke-width="2.0" marker-end="url(#arrowIndigo)"/>
+
+  <g id="DB2_HGNC_MGI" filter="url(#softGlow)">
+    <rect x="32" y="308" width="408" height="152" rx="10" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.4"/>
+    <rect x="32" y="308" width="408" height="32" rx="10" fill="#F0FDFA"/>
+    <text x="46" y="329" class="f-sans" font-size="12.4" font-weight="bold" fill="#0F172A">2. HGNC (2025) &amp; MGI / Ensembl BioMart</text>
+    
+    <g id="DB_Cylinder_HGNC">
+      <path d="M 46 358.5 L 46 407.5 A 26.0 6.5 0 0 0 98 407.5 L 98 358.5 Z"
+            fill="url(#dbTeal)" stroke="#0F766E" stroke-width="1.2"/>
+      <ellipse cx="72.0" cy="358.5" rx="26.0" ry="6.5" fill="#FFFFFF" fill-opacity="0.32" stroke="#0F766E" stroke-width="1.2"/>
+      <path d="M 46 368.5 A 26.0 6.5 0 0 0 98 368.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.0"/>
+      <text x="72.0" y="388.0" text-anchor="middle" class="f-sans" font-size="9.5" font-weight="bold" fill="#FFFFFF">HGNC</text>
+    </g>
+    <g class="f-sans" font-size="10.4" fill="#334155">
+      <text x="110" y="364" font-weight="bold" fill="#0F766E">Human/Mouse Symbol Canonicalization &amp; Orthology</text>
+      <text x="110" y="384" class="f-mono" font-size="9.6" fill="#475569">00_hgnc_legacy_gene_audit.json (213 merges)</text>
+      <text x="110" y="406">19,805 RNA / 20,475 ATAC genes (0 legacy) + 71</text>
+      <text x="110" y="423">conserved TF orthologs</text>
+    </g>
+  </g>
+  <line x1="442" y1="384" x2="490" y2="384" stroke="#0F766E" stroke-width="2.0" marker-end="url(#arrowIndigo)"/>
+
+  <g id="DB3_LAMBERT" filter="url(#softGlow)">
+    <rect x="32" y="474" width="408" height="152" rx="10" fill="#FFFFFF" stroke="#3730A3" stroke-width="1.4"/>
+    <rect x="32" y="474" width="408" height="32" rx="10" fill="#EEF2FF"/>
+    <text x="46" y="495" class="f-sans" font-size="12.4" font-weight="bold" fill="#0F172A">3. Lambert et al., Cell 2018 HumanTFs</text>
+    
+    <g id="DB_Cylinder_DBD-TF">
+      <path d="M 46 524.5 L 46 573.5 A 26.0 6.5 0 0 0 98 573.5 L 98 524.5 Z"
+            fill="url(#dbIndigo)" stroke="#3730A3" stroke-width="1.2"/>
+      <ellipse cx="72.0" cy="524.5" rx="26.0" ry="6.5" fill="#FFFFFF" fill-opacity="0.32" stroke="#3730A3" stroke-width="1.2"/>
+      <path d="M 46 534.5 A 26.0 6.5 0 0 0 98 534.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.0"/>
+      <text x="72.0" y="554.0" text-anchor="middle" class="f-sans" font-size="9.5" font-weight="bold" fill="#FFFFFF">DBD-TF</text>
+    </g>
+    <g class="f-sans" font-size="10.4" fill="#334155">
+      <text x="110" y="530" font-weight="bold" fill="#3730A3">Curated Sequence-Specific DBD TFs + AnimalTFDB</text>
+      <text x="110" y="550" class="f-mono" font-size="9.6" fill="#475569">lambert2018_tf_names.txt · allTFs_hg38/mm10.txt</text>
+      <text x="110" y="572">1,639 human DBD TFs (+4 tagged co-regs); purges</text>
+      <text x="110" y="589">non-DBD TOB2 &amp; SFTPC</text>
+    </g>
+  </g>
+  <line x1="442" y1="550" x2="490" y2="550" stroke="#3730A3" stroke-width="2.0" marker-end="url(#arrowIndigo)"/>
+
+  <g id="DB4_HOCOMOCO" filter="url(#softGlow)">
+    <rect x="32" y="640" width="408" height="152" rx="10" fill="#FFFFFF" stroke="#3730A3" stroke-width="1.4"/>
+    <rect x="32" y="640" width="408" height="32" rx="10" fill="#EEF2FF"/>
+    <text x="46" y="661" class="f-sans" font-size="12.4" font-weight="bold" fill="#0F172A">4. HOCOMOCO v11 / v13 &amp; CIS-BP / HOMER</text>
+    
+    <g id="DB_Cylinder_PWM">
+      <path d="M 46 690.5 L 46 739.5 A 26.0 6.5 0 0 0 98 739.5 L 98 690.5 Z"
+            fill="url(#dbIndigo)" stroke="#3730A3" stroke-width="1.2"/>
+      <ellipse cx="72.0" cy="690.5" rx="26.0" ry="6.5" fill="#FFFFFF" fill-opacity="0.32" stroke="#3730A3" stroke-width="1.2"/>
+      <path d="M 46 700.5 A 26.0 6.5 0 0 0 98 700.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.0"/>
+      <text x="72.0" y="720.0" text-anchor="middle" class="f-sans" font-size="9.5" font-weight="bold" fill="#FFFFFF">PWM</text>
+    </g>
+    <g class="f-sans" font-size="10.4" fill="#334155">
+      <text x="110" y="696" font-weight="bold" fill="#3730A3">TF DNA-Binding Motif PWM &amp; cisTarget Feather DBs</text>
+      <text x="110" y="716" class="f-mono" font-size="9.6" fill="#475569">HOCOMOCOv11/v13_HUMAN.pfm · CIS-BP_FigR.pfm</text>
+      <text x="110" y="738">729+ PWMs scanning 427,057 peaks → 17,951</text>
+      <text x="110" y="755">TF–cCRE–TG triples &amp; seqlogos</text>
+    </g>
+  </g>
+  <line x1="442" y1="716" x2="490" y2="716" stroke="#3730A3" stroke-width="2.0" marker-end="url(#arrowIndigo)"/>
+
+  <g id="DB5_ENCODE_CHIP" filter="url(#softGlow)">
+    <rect x="32" y="806" width="408" height="152" rx="10" fill="#FFFFFF" stroke="#3730A3" stroke-width="1.4"/>
+    <rect x="32" y="806" width="408" height="32" rx="10" fill="#EEF2FF"/>
+    <text x="46" y="827" class="f-sans" font-size="12.4" font-weight="bold" fill="#0F172A">5. ENCODE &amp; ChIP-Atlas Epigenomic Reference</text>
+    
+    <g id="DB_Cylinder_ChIP">
+      <path d="M 46 856.5 L 46 905.5 A 26.0 6.5 0 0 0 98 905.5 L 98 856.5 Z"
+            fill="url(#dbIndigo)" stroke="#3730A3" stroke-width="1.2"/>
+      <ellipse cx="72.0" cy="856.5" rx="26.0" ry="6.5" fill="#FFFFFF" fill-opacity="0.32" stroke="#3730A3" stroke-width="1.2"/>
+      <path d="M 46 866.5 A 26.0 6.5 0 0 0 98 866.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.0"/>
+      <text x="72.0" y="886.0" text-anchor="middle" class="f-sans" font-size="9.5" font-weight="bold" fill="#FFFFFF">ChIP</text>
+    </g>
+    <g class="f-sans" font-size="10.4" fill="#334155">
+      <text x="110" y="862" font-weight="bold" fill="#3730A3">Human ChIP-seq &amp; Perturb-seq Gold Standards</text>
+      <text x="110" y="882" class="f-mono" font-size="9.6" fill="#475569">CD34+ benchmark · OCT4/SOX2/KLF4/MYC ChIP sets</text>
+      <text x="110" y="904">Validates 2.43× basal enrichment &amp; powers Layer-2</text>
+      <text x="110" y="921">OSKM ectopic ChIP audit</text>
+    </g>
+  </g>
+  <line x1="442" y1="882" x2="490" y2="882" stroke="#3730A3" stroke-width="2.0" marker-end="url(#arrowIndigo)"/>
+
+  <g id="DB6_OMNIPATH" filter="url(#softGlow)">
+    <rect x="1240" y="142" width="408" height="152" rx="10" fill="#FFFFFF" stroke="#B45309" stroke-width="1.4"/>
+    <rect x="1240" y="142" width="408" height="32" rx="10" fill="#FFFBEB"/>
+    <text x="1254" y="163" class="f-sans" font-size="12.4" font-weight="bold" fill="#0F172A">6. OmniPath &amp; Consensus LIANA+ Resource</text>
+    
+    <g id="DB_Cylinder_LIANA+">
+      <path d="M 1254 192.5 L 1254 241.5 A 26.0 6.5 0 0 0 1306 241.5 L 1306 192.5 Z"
+            fill="url(#dbAmber)" stroke="#B45309" stroke-width="1.2"/>
+      <ellipse cx="1280.0" cy="192.5" rx="26.0" ry="6.5" fill="#FFFFFF" fill-opacity="0.32" stroke="#B45309" stroke-width="1.2"/>
+      <path d="M 1254 202.5 A 26.0 6.5 0 0 0 1306 202.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.0"/>
+      <text x="1280.0" y="222.0" text-anchor="middle" class="f-sans" font-size="9.5" font-weight="bold" fill="#FFFFFF">LIANA+</text>
+    </g>
+    <g class="f-sans" font-size="10.4" fill="#334155">
+      <text x="1318" y="198" font-weight="bold" fill="#B45309">Extracellular Niche Ligand → Receptor Atlas</text>
+      <text x="1318" y="218" class="f-mono" font-size="9.6" fill="#475569">FGF10–FGFR2 · NRG1–ERBB2/3 · MIF–CD74 · SPP1–CD44</text>
+      <text x="1318" y="240">Maps mesenchymal, endothelial &amp; macrophage ligands</text>
+      <text x="1318" y="257">to epithelial receptors</text>
+    </g>
+  </g>
+  <line x1="1238" y1="218" x2="1190" y2="218" stroke="#B45309" stroke-width="2.0" marker-end="url(#arrowAmber)"/>
+
+  <g id="DB7_RTF_UNIPROT" filter="url(#softGlow)">
+    <rect x="1240" y="308" width="408" height="152" rx="10" fill="#FFFFFF" stroke="#B45309" stroke-width="1.4"/>
+    <rect x="1240" y="308" width="408" height="32" rx="10" fill="#FFFBEB"/>
+    <text x="1254" y="329" class="f-sans" font-size="12.4" font-weight="bold" fill="#0F172A">7. combined_RTF × UniProtKB GO:0005886</text>
+    
+    <g id="DB_Cylinder_RTF">
+      <path d="M 1254 358.5 L 1254 407.5 A 26.0 6.5 0 0 0 1306 407.5 L 1306 358.5 Z"
+            fill="url(#dbAmber)" stroke="#B45309" stroke-width="1.2"/>
+      <ellipse cx="1280.0" cy="358.5" rx="26.0" ry="6.5" fill="#FFFFFF" fill-opacity="0.32" stroke="#B45309" stroke-width="1.2"/>
+      <path d="M 1254 368.5 A 26.0 6.5 0 0 0 1306 368.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.0"/>
+      <text x="1280.0" y="388.0" text-anchor="middle" class="f-sans" font-size="9.5" font-weight="bold" fill="#FFFFFF">RTF</text>
+    </g>
+    <g class="f-sans" font-size="10.4" fill="#334155">
+      <text x="1318" y="364" font-weight="bold" fill="#B45309">KEGG + Reactome + NetPath + SignaLink Surface Filter</text>
+      <text x="1318" y="384" class="f-mono" font-size="9.6" fill="#475569">combined_RTF.parquet (plasma-membrane filtered)</text>
+      <text x="1318" y="406">1,490 surface Receptor→TF pairs tested (2,000</text>
+      <text x="1318" y="423">perms) → 761 BH q &lt; 0.05</text>
+    </g>
+  </g>
+  <line x1="1238" y1="384" x2="1190" y2="384" stroke="#B45309" stroke-width="2.0" marker-end="url(#arrowAmber)"/>
+
+  <g id="DB8_MSIGDB" filter="url(#softGlow)">
+    <rect x="1240" y="474" width="408" height="152" rx="10" fill="#FFFFFF" stroke="#B45309" stroke-width="1.4"/>
+    <rect x="1240" y="474" width="408" height="32" rx="10" fill="#FFFBEB"/>
+    <text x="1254" y="495" class="f-sans" font-size="12.4" font-weight="bold" fill="#0F172A">8. MSigDB v2025.1 (C5:GOBP · Hallmark · Reactome)</text>
+    
+    <g id="DB_Cylinder_GOBP">
+      <path d="M 1254 524.5 L 1254 573.5 A 26.0 6.5 0 0 0 1306 573.5 L 1306 524.5 Z"
+            fill="url(#dbAmber)" stroke="#B45309" stroke-width="1.2"/>
+      <ellipse cx="1280.0" cy="524.5" rx="26.0" ry="6.5" fill="#FFFFFF" fill-opacity="0.32" stroke="#B45309" stroke-width="1.2"/>
+      <path d="M 1254 534.5 A 26.0 6.5 0 0 0 1306 534.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.0"/>
+      <text x="1280.0" y="554.0" text-anchor="middle" class="f-sans" font-size="9.5" font-weight="bold" fill="#FFFFFF">GOBP</text>
+    </g>
+    <g class="f-sans" font-size="10.4" fill="#334155">
+      <text x="1318" y="530" font-weight="bold" fill="#B45309">Human &amp; Mouse Gene Ontology Pathway Collections</text>
+      <text x="1318" y="550" class="f-mono" font-size="9.6" fill="#475569">msigdb.v2025.1.Hs.symbols.gmt · Mm.symbols.gmt</text>
+      <text x="1318" y="572">FuncEnrich biological process annotation of Tucker</text>
+      <text x="1318" y="589">RegFactors (≥3 genes)</text>
+    </g>
+  </g>
+  <line x1="1238" y1="550" x2="1190" y2="550" stroke="#B45309" stroke-width="2.0" marker-end="url(#arrowAmber)"/>
+
+  <g id="DB9_LINCS_SIPER" filter="url(#softGlow)">
+    <rect x="1240" y="640" width="408" height="152" rx="10" fill="#FFFFFF" stroke="#86198F" stroke-width="1.4"/>
+    <rect x="1240" y="640" width="408" height="32" rx="10" fill="#FDF4FF"/>
+    <text x="1254" y="661" class="f-sans" font-size="12.4" font-weight="bold" fill="#0F172A">9. NIH LINCS L1000 + Tahoe-100M + SiPer</text>
+    
+    <g id="DB_Cylinder_LINCS">
+      <path d="M 1254 690.5 L 1254 739.5 A 26.0 6.5 0 0 0 1306 739.5 L 1306 690.5 Z"
+            fill="url(#dbPlum)" stroke="#86198F" stroke-width="1.2"/>
+      <ellipse cx="1280.0" cy="690.5" rx="26.0" ry="6.5" fill="#FFFFFF" fill-opacity="0.32" stroke="#86198F" stroke-width="1.2"/>
+      <path d="M 1254 700.5 A 26.0 6.5 0 0 0 1306 700.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.0"/>
+      <text x="1280.0" y="720.0" text-anchor="middle" class="f-sans" font-size="9.5" font-weight="bold" fill="#FFFFFF">LINCS</text>
+    </g>
+    <g class="f-sans" font-size="10.4" fill="#334155">
+      <text x="1318" y="696" font-weight="bold" fill="#86198F">Chemical-Transcriptomic Perturbagen Signatures</text>
+      <text x="1318" y="716" class="f-mono" font-size="9.6" fill="#475569">AT2_to_TiP_compounds.csv (&gt;20,000 perturbagens)</text>
+      <text x="1318" y="738">Identifies Decitabine (109.8), CHIR99021, RepSox &amp;</text>
+      <text x="1318" y="755">NR3C1 Steroid Paradox</text>
+    </g>
+  </g>
+  <line x1="1238" y1="716" x2="1190" y2="716" stroke="#86198F" stroke-width="2.0" marker-end="url(#arrowCrimson)"/>
+
+  <g id="DB10_PERTFORMER" filter="url(#softGlow)">
+    <rect x="1240" y="806" width="408" height="152" rx="10" fill="#FFFFFF" stroke="#86198F" stroke-width="1.4"/>
+    <rect x="1240" y="806" width="408" height="32" rx="10" fill="#FDF4FF"/>
+    <text x="1254" y="827" class="f-sans" font-size="12.4" font-weight="bold" fill="#0F172A">10. PertFormer 3B Single-Cell Foundation Model</text>
+    
+    <g id="DB_Cylinder_3B-FM">
+      <path d="M 1254 856.5 L 1254 905.5 A 26.0 6.5 0 0 0 1306 905.5 L 1306 856.5 Z"
+            fill="url(#dbPlum)" stroke="#86198F" stroke-width="1.2"/>
+      <ellipse cx="1280.0" cy="856.5" rx="26.0" ry="6.5" fill="#FFFFFF" fill-opacity="0.32" stroke="#86198F" stroke-width="1.2"/>
+      <path d="M 1254 866.5 A 26.0 6.5 0 0 0 1306 866.5" fill="none" stroke="#FFFFFF" stroke-opacity="0.55" stroke-width="1.0"/>
+      <text x="1280.0" y="886.0" text-anchor="middle" class="f-sans" font-size="9.5" font-weight="bold" fill="#FFFFFF">3B-FM</text>
+    </g>
+    <g class="f-sans" font-size="10.4" fill="#334155">
+      <text x="1318" y="862" font-weight="bold" fill="#86198F">Pretrained 3-Billion-Parameter Perturbation Transformer</text>
+      <text x="1318" y="882" class="f-mono" font-size="9.6" fill="#475569">distaltf_fate_proximity_readout.json (zero-shot)</text>
+      <text x="1318" y="904">Orthogonal validation: human DistalTF_KI +0.1067</text>
+      <text x="1318" y="921">(1.93× &gt; OSKM); mouse flat</text>
+    </g>
+  </g>
+  <line x1="1238" y1="882" x2="1190" y2="882" stroke="#86198F" stroke-width="2.0" marker-end="url(#arrowCrimson)"/>
+
+  <g id="Module_S1_Atlas_QC" filter="url(#cardShadow)">
+    <rect x="494" y="148" width="692" height="140" rx="11" fill="#FFFFFF" stroke="#0F766E" stroke-width="1.7"/>
+    <rect x="494" y="148" width="692" height="34" rx="11" fill="#F0FDFA"/>
+    <text x="840" y="170" text-anchor="middle" class="f-sans" font-size="12.8" font-weight="bold" fill="#0F766E">Module I · Multiome Harmonization, TSS Windowing &amp; Niche Inputs</text>
+    <g class="f-sans" font-size="10.8" fill="#334155">
+      <text x="512" y="202">• <tspan font-weight="bold" fill="#0F172A">Inputs:</tspan> DB #1 (GENCODE GTF) + DB #2 (HGNC/MGI) + DB #6 (OmniPath/LIANA+)</text>
+      <text x="512" y="228">• <tspan font-weight="bold" fill="#0F172A">Outputs:</tspan> 10,256 human &amp; 4,084 mouse cells · 0 legacy genes · ±100 kb TSS loci</text>
+      <text x="512" y="256" class="f-mono" font-size="10.0" fill="#0F766E">Primary Evidence: 00_atlas_audit.json · 01_harmonization_benchmark.csv · Vignettes V100-1..4</text>
+    </g>
+  </g>
+<line x1="840" y1="290" x2="840" y2="312" stroke="#475569" stroke-width="2.0" marker-end="url(#arrowSlate)"/>
+
+  <g id="Module_S2_Basal_Scaffold" filter="url(#cardShadow)">
+    <rect x="494" y="314" width="692" height="140" rx="11" fill="#FFFFFF" stroke="#0369A1" stroke-width="1.7"/>
+    <rect x="494" y="314" width="692" height="34" rx="11" fill="#E0F2FE"/>
+    <text x="840" y="336" text-anchor="middle" class="f-sans" font-size="12.8" font-weight="bold" fill="#0369A1">Module II · Cross-Species Orthology &amp; Plasma-Membrane RTF Gate</text>
+    <g class="f-sans" font-size="10.8" fill="#334155">
+      <text x="512" y="368">• <tspan font-weight="bold" fill="#0F172A">Inputs:</tspan> DB #2 (71 MGI↔HGNC Orthologs) + DB #7 (combined_RTF × GO:0005886)</text>
+      <text x="512" y="394">• <tspan font-weight="bold" fill="#0F172A">Outputs:</tspan> 761 / 1,490 significant surface Receptor→TF pairs (MIF→CD74→CEBPD, FGF10→FGFR2→ETV5)</text>
+      <text x="512" y="422" class="f-mono" font-size="10.0" fill="#0369A1">Primary Evidence: lung_rtf_signaling_cascades.csv · mouse_human_conservation_q2.csv · V500-1..2</text>
+    </g>
+  </g>
+<line x1="840" y1="456" x2="840" y2="478" stroke="#475569" stroke-width="2.0" marker-end="url(#arrowSlate)"/>
+
+  <g id="Module_S3_DBD_Regulator_Hygiene" filter="url(#cardShadow)">
+    <rect x="494" y="480" width="692" height="140" rx="11" fill="#FFFFFF" stroke="#3730A3" stroke-width="1.7"/>
+    <rect x="494" y="480" width="692" height="34" rx="11" fill="#EEF2FF"/>
+    <text x="840" y="502" text-anchor="middle" class="f-sans" font-size="12.8" font-weight="bold" fill="#3730A3">Module III · DBD Regulator Gate, MSNGC Lag Engine &amp; RegFactor GOBP</text>
+    <g class="f-sans" font-size="10.8" fill="#334155">
+      <text x="512" y="534">• <tspan font-weight="bold" fill="#0F172A">Inputs:</tspan> DB #3 (Lambert 1,639 TFs) + DB #8 (MSigDB v2025.1 C5:GOBP)</text>
+      <text x="512" y="560">• <tspan font-weight="bold" fill="#0F172A">Outputs:</tspan> Q1 epoch masters vs transients (432 rows) + Q2 persistent cores + GOBP dotplots</text>
+      <text x="512" y="588" class="f-mono" font-size="10.0" fill="#3730A3">Primary Evidence: q1_timepoint_masters_vs_scenicplus.csv · v400_lung_regfactor_gobp_enrichment.csv</text>
+    </g>
+  </g>
+<line x1="840" y1="622" x2="840" y2="644" stroke="#475569" stroke-width="2.0" marker-end="url(#arrowSlate)"/>
+
+  <g id="Module_S4_Motif_cCRE_Network" filter="url(#cardShadow)">
+    <rect x="494" y="646" width="692" height="140" rx="11" fill="#FFFFFF" stroke="#059669" stroke-width="1.7"/>
+    <rect x="494" y="646" width="692" height="34" rx="11" fill="#ECFDF5"/>
+    <text x="840" y="668" text-anchor="middle" class="f-sans" font-size="12.8" font-weight="bold" fill="#059669">Module IV · Cis-Motif Basal eGRN &amp; Chemical Perturbagen Audit</text>
+    <g class="f-sans" font-size="10.8" fill="#334155">
+      <text x="512" y="700">• <tspan font-weight="bold" fill="#0F172A">Inputs:</tspan> DB #4 (HOCOMOCOv11/v13 + CIS-BP) + DB #9 (LINCS / Tahoe / SiPer)</text>
+      <text x="512" y="726">• <tspan font-weight="bold" fill="#0F172A">Outputs:</tspan> 17,951 TF–cCRE–TG triples (8,270 pure-ATAC) + Steroid Paradox resolution &amp; DNMT1i</text>
+      <text x="512" y="754" class="f-mono" font-size="10.0" fill="#059669">Primary Evidence: v200_cis_peak_gene_correlations.csv · AT2_to_TiP_compounds.csv · V200-1..3</text>
+    </g>
+  </g>
+<line x1="840" y1="788" x2="840" y2="810" stroke="#475569" stroke-width="2.0" marker-end="url(#arrowSlate)"/>
+
+  <g id="Module_S5_Benchmark_and_FM" filter="url(#cardShadow)">
+    <rect x="494" y="812" width="692" height="140" rx="11" fill="#FFFFFF" stroke="#9F1239" stroke-width="1.7"/>
+    <rect x="494" y="812" width="692" height="34" rx="11" fill="#FFF1F2"/>
+    <text x="840" y="834" text-anchor="middle" class="f-sans" font-size="12.8" font-weight="bold" fill="#9F1239">Module V · ChIP Gold-Standard, OSKM Layer-2 Audit &amp; PertFormer 3B</text>
+    <g class="f-sans" font-size="10.8" fill="#334155">
+      <text x="512" y="866">• <tspan font-weight="bold" fill="#0F172A">Inputs:</tspan> DB #5 (ENCODE / ChIP-Atlas) + DB #10 (PertFormer 3B Foundation Model)</text>
+      <text x="512" y="892">• <tspan font-weight="bold" fill="#0F172A">Outputs:</tspan> 2.43× CD34+ fold · 628× cleaner LungTF vs OSKM · 1.93× PertFormer proximity → 16 Candidates</text>
+      <text x="512" y="920" class="f-mono" font-size="10.0" fill="#9F1239">Primary Evidence: 04_oskm_summary.json · distaltf_fate_proximity_readout.json · actionable_candidates</text>
+    </g>
+  </g>
+
+  <g id="Software_Reproducibility_Bar" filter="url(#cardShadow)">
+    <rect x="32" y="978" width="1616" height="150" rx="12" fill="#F8FAFC" stroke="#64748B" stroke-width="1.5"/>
+    <rect x="32" y="978" width="1616" height="36" rx="12" fill="#1E293B"/>
+    <text x="54" y="1001" class="f-sans" font-size="13.5" font-weight="bold" fill="#FFFFFF">Containerized 14-Package Computational Ecosystem (scmagnify-scelixir:1.0 · core-cpu &amp; gpu-cuda Docker Stages · 10/10 + 43/43 Unit Tests)</text>
+    <g class="f-sans" font-size="11.1" fill="#1E293B">
+      <rect x="48" y="1026" width="378" height="88" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1"/>
+      <text x="62" y="1047" font-weight="bold" fill="#0369A1">Manifold, Trajectory &amp; Preprocessing</text>
+      <text x="62" y="1068" class="f-mono" font-size="10.1" fill="#334155">Scanpy · AnnData 0.10.8 · MuData 0.2.3</text>
+      <text x="62" y="1086" class="f-mono" font-size="10.1" fill="#334155">quadbio CSS · Harmonypy · BBKNN · UMAP</text>
+      <text x="62" y="1104" class="f-mono" font-size="10.1" fill="#334155">CellRank 2 (Pseudotime &amp; Velocity Kernels)</text>
+
+      <rect x="442" y="1026" width="398" height="88" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1"/>
+      <text x="456" y="1047" font-weight="bold" fill="#065F46">Dynamic &amp; Enhancer GRN Inference</text>
+      <text x="456" y="1068" class="f-mono" font-size="10.1" fill="#334155">scMagnify v0.1.1-scelixir-repro (PyTorch 2.4)</text>
+      <text x="456" y="1086" class="f-mono" font-size="10.1" fill="#334155">SCENIC+ · pySCENIC · Decoupler ≥2.1 (MLM)</text>
+      <text x="456" y="1104" class="f-mono" font-size="10.1" fill="#334155">TensorLy 0.9.0 (Tucker) · PyRanges · htslib</text>
+
+      <rect x="856" y="1026" width="394" height="88" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1"/>
+      <text x="870" y="1047" font-weight="bold" fill="#9F1239">Perturbation, Velocity &amp; Landscape Modeling</text>
+      <text x="870" y="1068" class="f-mono" font-size="10.1" fill="#334155">CellOracle · RegVelo · Dynamo (LAP/3D)</text>
+      <text x="870" y="1086" class="f-mono" font-size="10.1" fill="#334155">SciPy 1.13.1 / Statsmodels (LSO-Ridge Pareto)</text>
+      <text x="870" y="1104" class="f-mono" font-size="10.1" fill="#334155">PertFormer 3B · LINCS / SiPer · NetworkX</text>
+
+      <rect x="1266" y="1026" width="366" height="88" rx="8" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.1"/>
+      <text x="1280" y="1047" font-weight="bold" fill="#3730A3">Vignette Visualization &amp; Cloud Scale-Out</text>
+      <text x="1280" y="1068" class="f-mono" font-size="10.1" fill="#334155">pyCirclize · GRNVisualizer · GenomeViewer</text>
+      <text x="1280" y="1086" class="f-mono" font-size="10.1" fill="#334155">bedtools / NumPy O(L) coverage · adjustText</text>
+      <text x="1280" y="1104" class="f-mono" font-size="10.1" fill="#334155">Docker CPU/GPU · Gemini Interactions API</text>
+    </g>
+  </g>
+</svg>
